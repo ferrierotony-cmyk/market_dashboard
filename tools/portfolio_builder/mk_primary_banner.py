@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt, numpy as np
 
 BG, ORANGE, GREY, INK, MUTE = "#0b0b0c", "#f26a1b", "#8a8892", "#ffffff", "#a8a8ae"
 DAYS = ["Mon 16", "Tue 17", "Wed 18", "Thu 19"]
-VOL = [12.351, 15.18, 6.05, 12.20]      # US investment grade priced, $ billions
+VOL = [12.351, 15.18, 6.051, 12.20]      # US investment grade priced, $ billions
 TIGHT = [27.0, 30.8, 26.4, 29.8]       # average tightening from first talk to pricing, basis points
 x = np.arange(4)
 for name, size, fs in (("banners", (24, 10.3), 1.0), ("thumbs", (16, 9), .8)):
