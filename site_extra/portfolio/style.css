@@ -681,6 +681,7 @@ html[data-motion="off"]::view-transition-group(*), html[data-motion="off"]::view
 .vt-finance-society { view-transition-name: fig-finance-society; view-transition-class: figure; }
 .vt-lab { view-transition-name: fig-lab; view-transition-class: figure; }
 .vt-media { view-transition-name: fig-media; view-transition-class: figure; }
+.vt-primary { view-transition-name: fig-primary; view-transition-class: figure; }
 .vt-research { view-transition-name: fig-research; view-transition-class: figure; }
 .vt-sales-team { view-transition-name: fig-sales-team; view-transition-class: figure; }
 .vt-skills { view-transition-name: fig-skills; view-transition-class: figure; }

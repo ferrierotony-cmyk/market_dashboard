@@ -161,6 +161,7 @@ CASES = [
     ("media.html", "Project", "Media DCF models and credit comps", "Five media companies on one template, compared as credits.", ("6.6x", "Skydance net leverage")),
     ("research.html", "Project", "Green bond pricing", "Do green bonds price tighter at issue? 153 matched pairs.", ("2.4 bps", "average gap, not significant")),
     ("tender.html", "Project", "Tender Tracker", "A daily tracker of bond tender and exchange offers.", ("9 in 10", "types and dates right on unseen filings")),
+    ("primary.html", "Project", "Primary Market Monitor", "Every new bond deal I can see, from first talk to pricing.", ("28.6 bps", "tighter from talk to pricing, US investment grade")),
     ("dashboard.html", "Project", "Morning Market Dashboard", "Is the new issue window open? One score, every morning.", ("7 inputs", "from VIX to the 10 year")),
     ("lab.html", "Project", "Fed Liquidity Lab", "Does Fed liquidity tell you when to own less? I tested it.", ("6.0%", "a year, against 8.1% for buy and hold")),
     ("creditkit.html", "Project", "Credit Research Toolkit", "Spreads an issuer from SEC filings and flags what changed.", ("$159.6bn", "AT&T debt, matched to its release")),
@@ -221,7 +222,7 @@ def case_page(fname, title, desc, kind, h1, meta, lede, sections, banner=None):
 
 # ---------- index ----------
 THUMBS = {
-    "research.html": "assets/thumbs/research.jpg", "tender.html": "assets/thumbs/tender.jpg", "dashboard.html": "assets/thumbs/dashboard.jpg", "lab.html": "assets/thumbs/lab.jpg", "creditkit.html": "assets/thumbs/creditkit.jpg",
+    "research.html": "assets/thumbs/research.jpg", "tender.html": "assets/thumbs/tender.jpg", "dashboard.html": "assets/thumbs/dashboard.jpg", "lab.html": "assets/thumbs/lab.jpg", "creditkit.html": "assets/thumbs/creditkit.jpg", "primary.html": "assets/thumbs/primary.jpg",
     "media.html": "assets/thumbs/media.jpg", 
     "valuation.html": "assets/thumbs/valuation.jpg",
     
@@ -260,6 +261,7 @@ def pick(*files, big=False):
 WORK = pick("finsight.html", big=True) + pick("media.html", "research.html", "tender.html", "dashboard.html", "creditkit.html", "valuation.html")
 
 timeline = [
+    ("Nov 2026 to now", "Primary Market Monitor", "A log of new bond deals from first talk to pricing, and how they traded after.", "primary.html"),
     ("Nov 2026", "Credit Research Toolkit", "Spreads an issuer from SEC filings and checks a watchlist.", "creditkit.html"),
     ("Nov 2026", "Fed Liquidity Lab", "Rules tested against buy and hold. The rules lost, and I published that.", "lab.html"),
     ("Oct 2026", "Media DCF models and credit comps", "Five companies on one template, then a credit comparison.", "media.html"),
@@ -316,7 +318,7 @@ index_main = f"""<section class="hero" id="top"><div class="wrap">
   <dl class="story">
     <div><dt>Fixed income</dt><dd><a href="research.html">Green bond pricing</a> &middot; <a href="ccr.html">Commonwealth Capital Research</a></dd></div>
     <div><dt>Credit research</dt><dd><a href="media.html">Media DCF models and credit comps</a> &middot; <a href="creditkit.html">Credit Research Toolkit</a></dd></div>
-    <div><dt>Syndicate</dt><dd><a href="finsight.html">Finsight</a> &middot; <a href="dashboard.html">Morning Market Dashboard</a></dd></div>
+    <div><dt>Syndicate</dt><dd><a href="finsight.html">Finsight</a> &middot; <a href="primary.html">Primary Market Monitor</a> &middot; <a href="dashboard.html">Morning Market Dashboard</a></dd></div>
     <div><dt>Debt capital markets</dt><dd><a href="finsight.html">Finsight</a> &middot; <a href="tender.html">Tender Tracker</a></dd></div>
   </dl>
 </div></section>
@@ -799,6 +801,44 @@ case_page("lab.html", "Fed Liquidity Lab", "A weekly tracker of the Fed's balanc
               "CPI, GDP and a few other series are used as last revised, not as first published, so some revision look ahead remains. Real vintages need an API key I have not used yet.",
               "Nothing here is investment advice. Data from FRED at the Federal Reserve Bank of St. Louis, the Cleveland Fed, the Atlanta Fed and the NY Fed. No Bloomberg data and nothing from an employer."))],
           banner=("assets/banners/lab.jpg", "Net liquidity, orange, and the Treasury General Account, grey, 2021 to 2026. FRED data."))
+
+# ---------- primary market monitor ----------
+case_page("primary.html", "Primary Market Monitor", "A daily log of new bond deals from first price talk to pricing, with how they traded after.",
+          "Project", "Primary Market Monitor", "Personal project. November 2026. Bloomberg, Excel and FRED.",
+          "A log of every new bond deal I can see, from first talk to where it priced.",
+          [("In short", "In short",
+            story("How far do deals tighten from first talk to pricing, and do they hold it once they trade?",
+                  "303 tranches logged from the new issue monitor, November 9 to 30, 2026. Ten bonds followed in the secondary.",
+                  "US investment grade deals priced 28.6 basis points inside first talk in the week of November 16, with $45.8 billion sold while stocks fell.",
+                  "Demand for new bonds held up in a week when the index got wider.")),
+           ("The week of November 16", "Four days, $45.8 billion",
+            '<div class="stats">' + "".join('<div class="stat"><div class="n">%s</div><p>%s</p></div>' % (n, e(t)) for n, t in [
+                ('303', "Tranches logged, November 9 to 30."),
+                ('$45.8bn', "US investment grade priced in the week of November 16, across 57 tranches."),
+                ('28.6 bps', "Average tightening from first talk to pricing on those deals, where I had both levels."),
+                ('28.0 bps', "The same measure across 47 euro investment grade tranches."),
+                ('7 of 7', "Investment grade bonds I follow that were tighter on November 30 than on November 20."),
+                ('1 of 3', "High yield bonds I follow that still trade below their issue price.")]) + '</div>' +
+            P("Monday the 16th opened with stocks falling and the market still took $12.4 billion. Tuesday was the largest day at $15.2 billion. Schneider Electric sold $10 billion in eight parts that day to pay for PTC. Boston Scientific followed on Thursday with $3 billion and 4.25 billion euros for Penumbra. Both companies said so in their own releases.")),
+           ("After pricing", "Did they hold it",
+            P("I picked ten of the larger deals and pulled where each one traded on November 20 and again on November 30. The seven investment grade bonds were 4.3 basis points tighter on average the second time. Over about the same days the ICE BofA investment grade index went from 98 to 99, so the new bonds did better than the index.",
+              "The 10 year Treasury fell from 5.15 percent on November 13 to 4.85 on November 25. Most of the price gain on the long bonds is rates and not credit. In high yield, two of the three are above issue and one is still below it.")),
+           ("What I log", "One row a tranche",
+            bul(["<b>The deal.</b> Issuer, size, tenor, rank, format and the banks running it.",
+                 "<b>The levels.</b> First talk, guidance and the final spread or yield, with the move between them worked out.",
+                 "<b>The reason.</b> Use of proceeds where the company has said it, such as an acquisition or a refinancing.",
+                 "<b>The market that day.</b> Treasury yields, index spreads and the VIX, so a weak book can be read against the tape.",
+                 "<b>What is still open.</b> Deals stuck at talk for more than a week get flagged. Three were on November 30."])),
+           ("How it is built", "A workbook, by hand",
+            P("An Excel workbook with one row a tranche. The school terminal does not allow exports, so I read the monitor each morning and the rows go in by hand. The stats, the front page and the charts are formulas off the log. Treasury yields, index spreads and the VIX come from FRED. I used Claude to help build the workbook and I checked the numbers myself.")),
+           ("What it does not show", "The limits",
+            bul(["<b>Order books.</b> Book size and new issue concession are not on the monitor, so cover is blank. That is the next thing to add.",
+                 "<b>Every deal.</b> I skip taps and anything under about $50 million. The Asian and euro rows are only as complete as the screen I saw that morning.",
+                 "<b>Clean talk.</b> When talk is a range I log the wide end, so the tightening reads a little high.",
+                 "<b>A long sample.</b> Three weeks, and one of them was Thanksgiving. It is a log and not a study."])),
+           ("Sources", "Where the numbers come from",
+            P("The deal log is typed from a Bloomberg terminal at UMass Lowell. The deal rows and the bond levels stay off this site. What is here is my own counts and averages. Index spreads are ICE BofA series from FRED. Nothing here is investment advice and nothing comes from an employer."))],
+          banner=("assets/banners/primary.jpg", "US investment grade priced each day in the week of November 16, and the average move from first talk to pricing. My own tally from the log."))
 
 # ---------- credit toolkit ----------
 KIT = [("AT&T", "3.7x", "5.8x", "Re-underwrite", "Leverage over my 3.5x limit"),
