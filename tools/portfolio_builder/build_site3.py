@@ -165,6 +165,7 @@ CASES = [
     ("dashboard.html", "Project", "Morning Market Dashboard", "Is the new issue window open? One score, every morning.", ("7 inputs", "from VIX to the 10 year")),
     ("lab.html", "Project", "Fed Liquidity Lab", "Does Fed liquidity tell you when to own less? I tested it.", ("6.0%", "a year, against 8.1% for buy and hold")),
     ("creditkit.html", "Project", "Credit Research Toolkit", "Spreads an issuer from SEC filings and flags what changed.", ("$159.6bn", "AT&T debt, matched to its release")),
+    ("banks.html", "Project", "Regional Bank Credit Monitor", "Five super-regional banks scored the way a rating agency would.", ("5 of 5", "lost tangible equity in Q3 2026")),
     ("finsight.html", "Role", "Finsight", "Order books on 15 to 20 new deals a day.", ("25+", "liability management headlines")),
     ("ccr.html", "Role", "Commonwealth Capital Research", "Rates and credit newsletter for 200 subscribers.", None),
     ("bloomberg.html", "Role", "Bloomberg at UMass Lowell", "Terminal Assistant, and captain of the UML trading team.", ("$1M", "virtual book, long only")),
@@ -222,7 +223,7 @@ def case_page(fname, title, desc, kind, h1, meta, lede, sections, banner=None):
 
 # ---------- index ----------
 THUMBS = {
-    "research.html": "assets/thumbs/research.jpg", "tender.html": "assets/thumbs/tender.jpg", "dashboard.html": "assets/thumbs/dashboard.jpg", "lab.html": "assets/thumbs/lab.jpg", "creditkit.html": "assets/thumbs/creditkit.jpg", "primary.html": "assets/thumbs/primary.jpg",
+    "research.html": "assets/thumbs/research.jpg", "tender.html": "assets/thumbs/tender.jpg", "dashboard.html": "assets/thumbs/dashboard.jpg", "lab.html": "assets/thumbs/lab.jpg", "creditkit.html": "assets/thumbs/creditkit.jpg", "banks.html": "assets/thumbs/banks.jpg", "primary.html": "assets/thumbs/primary.jpg",
     "media.html": "assets/thumbs/media.jpg", 
     "valuation.html": "assets/thumbs/valuation.jpg",
     
@@ -258,9 +259,10 @@ def pick(*files, big=False):
     return '<ul class="cards">' + "".join(card_html(*by[f], big=big) for f in files) + "</ul>"
 
 
-WORK = pick("finsight.html", big=True) + pick("media.html", "research.html", "tender.html", "dashboard.html", "creditkit.html", "valuation.html")
+WORK = pick("finsight.html", big=True) + pick("media.html", "banks.html", "research.html", "tender.html", "dashboard.html", "creditkit.html", "valuation.html")
 
 timeline = [
+    ("Nov 2026", "Regional Bank Credit Monitor", "Five super-regional banks on capital, asset quality, profits and funding, then ranked against their bond spreads.", "banks.html"),
     ("Nov 2026 to now", "Primary Market Monitor", "A log of new bond deals from first talk to pricing, and how they traded after.", "primary.html"),
     ("Nov 2026", "Credit Research Toolkit", "Spreads an issuer from SEC filings and checks a watchlist.", "creditkit.html"),
     ("Nov 2026", "Fed Liquidity Lab", "Rules tested against buy and hold. The rules lost, and I published that.", "lab.html"),
@@ -317,7 +319,7 @@ index_main = f"""<section class="hero" id="top"><div class="wrap">
   <h2>One body of work, four desks</h2>
   <dl class="story">
     <div><dt>Fixed income</dt><dd><a href="research.html">Green bond pricing</a> &middot; <a href="ccr.html">Commonwealth Capital Research</a></dd></div>
-    <div><dt>Credit research</dt><dd><a href="media.html">Media DCF models and credit comps</a> &middot; <a href="creditkit.html">Credit Research Toolkit</a></dd></div>
+    <div><dt>Credit research</dt><dd><a href="media.html">Media DCF models and credit comps</a> &middot; <a href="creditkit.html">Credit Research Toolkit</a> &middot; <a href="banks.html">Regional Bank Credit Monitor</a></dd></div>
     <div><dt>Syndicate</dt><dd><a href="finsight.html">Finsight</a> &middot; <a href="primary.html">Primary Market Monitor</a> &middot; <a href="dashboard.html">Morning Market Dashboard</a></dd></div>
     <div><dt>Debt capital markets</dt><dd><a href="finsight.html">Finsight</a> &middot; <a href="tender.html">Tender Tracker</a></dd></div>
   </dl>
@@ -879,6 +881,43 @@ case_page("creditkit.html", "Credit Research Toolkit", "Two Python scripts that 
                  "<b>Spreads and ratings.</b> There is no free feed, so spreads are typed in and rating actions are not read.",
                  "<b>The schedule.</b> It failed for a week on my laptop after I moved the folder, and nothing told me. A job that fails quietly is worse than no job. It now runs on GitHub every weekday, and a failed check sends me an email."]))],
           banner=("assets/banners/creditkit.jpg", "Gross debt to reported EBITDA, straight from the filings. The 10.1x is AT&T's 2022 impairments. The dashed line is my limit."))
+
+# ---------- regional bank credit monitor ----------
+BK = [("USB", "A3 / A / A", "10.8%", "0.32%", "1.87%", "13.8%", "79%", "1"),
+      ("KEY", "Baa1 / BBB / A-", "11.1%", "0.55%", "1.22%", "11.8%", "74%", "2"),
+      ("TFC", "Baa1 / A- / A-", "10.7%", "0.41%", "1.25%", "8.4%", "79%", "3"),
+      ("PNC", "A3 / A- / A", "9.8%", "0.61%", "1.19%", "13.8%", "82%", "4"),
+      ("FITB", "Baa1 / BBB+ / BBB+", "10.0%", "0.73%", "1.61%", "9.6%", "76%", "5")]
+bk_table = '<div class="tablewrap"><table class="cmp"><thead><tr><th>Bank</th><th>Moody&#39;s / S&amp;P / Fitch</th><th>CET1</th><th>Problem loans to loans</th><th>Reserves to loans</th><th>ROE</th><th>Loans to deposits</th><th>My rank</th></tr></thead><tbody>' + \
+    "".join("<tr>" + "".join("<td>%s</td>" % e(v) for v in row) + "</tr>" for row in BK) + "</tbody></table></div>"
+case_page("banks.html", "Regional Bank Credit Monitor", "Five super-regional banks scored on capital, asset quality, profits and funding, then ranked against where their bonds trade.",
+          "Project", "Regional Bank Credit Monitor", "Personal project. November 2026. Bloomberg, bank filings and Excel.",
+          "Five regional banks, scored the way a rating agency scores them, then checked against the bond market.",
+          [("In short", "In short",
+            story("Which super-regional bank is the best credit, and does the bond market agree?",
+                  "Five quarters of regulatory ratios for PNC, KeyCorp, U.S. Bancorp, Truist and Fifth Third, sorted into the pillars the agencies use: capital, asset quality, profits and funding. Then each bank's senior bond spread, on bonds with call dates in 2029 and 2030.",
+                  "U.S. Bancorp is the strongest and trades the tightest. KeyCorp ranks second on the numbers but trades the widest. PNC ranks fourth and trades second tightest.",
+                  "On my numbers KeyCorp looks cheap and PNC looks rich. An S&P upgrade at KeyCorp, which has a positive outlook, would be the trigger.")),
+           ("The scorecard", "Third quarter 2026", bk_table +
+            '<p class="note">Ratios as each bank reported them for the quarter ended September 30, 2026. Ranks are equal weighted across six measures.</p>'),
+           ("What I found", "Three things the five banks share",
+            bul(["<b>Tangible equity fell at all five in the third quarter</b> while regulatory capital held. The likely reason is unrealized losses on bond portfolios when the 10 year went above 5.3 percent in October. Those losses hit tangible equity but not CET1 for banks this size.",
+                 "<b>Reserves are thinning.</b> Four of the five wrote off more than they set aside, or released reserves. Only U.S. Bancorp is still building, and the same pattern shows up across large banks.",
+                 "<b>Loans are growing faster than deposits</b> almost everywhere."]) +
+            P("Each bank also has its own story. PNC grew risk weighted assets 15 percent and CET1 fell four quarters in a row. Truist released reserves under a new CEO and moved loan risk to investors through its first credit linked note. Fifth Third closed Comerica and is the only bank in the group with problem loans rising.")),
+           ("The relative value call", "Where I disagree with the spreads",
+            P("I ranked each bank on the numbers and compared that rank with its spread rank. KeyCorp is second on fundamentals and widest in the market, with the best capital and funding in the group. PNC is fourth on fundamentals and second tightest. The market is paying for PNC's size and franchise, which my scorecard does not score.",
+              "Fifth Third looks slightly rich. It is last on the numbers, has the only negative outlook in the group, and still trades inside KeyCorp.")),
+           ("How it is built", "A workbook, by hand",
+            P("An Excel workbook with a page for each bank and a scorecard that ranks them with formulas, so changing a number changes the ranks. I read the quarterly ratios, ratings and spreads on a Bloomberg terminal at UMass Lowell and typed them in. Quarterly, not annual. Twice the annual page showed a capital ratio that was a year out of date.")),
+           ("What it does not show", "The limits",
+            bul(["<b>Commercial real estate.</b> CRE as a share of loans is not in yet. It is the next thing to add.",
+                 "<b>Equal weights.</b> Size, diversification and franchise are not scored.",
+                 "<b>Call dates.</b> KeyCorp's bond is callable about nine months later than three of the others, which is worth a few basis points on the curve.",
+                 "<b>The AOCI read.</b> It is my explanation for the tangible equity drop and I still need to confirm it in a 10-Q."])),
+           ("Sources", "Where the numbers come from",
+            P("Capital, asset quality and profit ratios are the banks' own reported figures for each quarter, read on a Bloomberg terminal and checkable in each bank's earnings release. Ratings are from Moody's, S&amp;P and Fitch. Bond levels stay off this site. What is here is my own ranking. Nothing here is investment advice."))],
+          banner=("assets/banners/banks.jpg", "CET1 ratio at each bank, third quarter 2025 against third quarter 2026, as reported. PNC fell the most."))
 
 # ---------- roles ----------
 case_page("finsight.html", "Finsight", "Debt Capital Markets Analyst Intern at Finsight, December 2025 to September 2026.",
