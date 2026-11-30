@@ -22,3 +22,5 @@ build_site3.py and the psky modules write no style attributes. A photo that need
 mk_tender_banner.py redraws the Tender Tracker banner and thumbnail from the tender run's events.csv.
 
 Motion uses the duration, easing, distance and blur tokens in styles/tokens.css. The scale follows transitions.dev by Jakub Antalik. A case file picture travels from its tile to its page through a class from vt, and the build adds the matching rule to the end of style.css.
+
+primary_stats.json holds the numbers on the Primary Market Monitor page. Copy them from the workbook's Stats and Secondary tabs, then rebuild. mk_primary_banner.py redraws its banner and thumbnail.

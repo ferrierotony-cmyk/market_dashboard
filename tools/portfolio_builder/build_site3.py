@@ -803,41 +803,47 @@ case_page("lab.html", "Fed Liquidity Lab", "A weekly tracker of the Fed's balanc
           banner=("assets/banners/lab.jpg", "Net liquidity, orange, and the Treasury General Account, grey, 2021 to 2026. FRED data."))
 
 # ---------- primary market monitor ----------
+# The numbers come from primary_stats.json. Update that file from the workbook's Stats and Secondary tabs, then rebuild.
+PM = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "primary_stats.json"), encoding="utf-8"))
 case_page("primary.html", "Primary Market Monitor", "A daily log of new bond deals from first price talk to pricing, with how they traded after.",
           "Project", "Primary Market Monitor", "Personal project. November 2026. Bloomberg, Excel and FRED.",
           "A log of every new bond deal I can see, from first talk to where it priced.",
           [("In short", "In short",
             story("How far do deals tighten from first talk to pricing, and do they hold it once they trade?",
-                  "303 tranches logged from the new issue monitor, November 9 to 30, 2026. Ten bonds followed in the secondary.",
-                  "US investment grade deals priced 28.6 basis points inside first talk in the week of November 16, with $45.8 billion sold while stocks fell.",
-                  "Demand for new bonds held up in a week when the index got wider.")),
-           ("The week of November 16", "Four days, $45.8 billion",
+                  "%(tranches)s tranches logged from the new issue monitor, %(first_day)s to %(as_of)s. Ten bonds followed in the secondary." % PM,
+                  "US investment grade deals priced %(usd_ig_tightening)s basis points inside first talk in the week of %(week)s, with $%(usd_ig_bn)s billion sold while stocks fell." % PM,
+                  "Demand for new bonds held up in a week when the index got wider. One high yield deal did not get done.")),
+           ("The week of %(week)s" % PM, "Four days, $%(usd_ig_bn)s billion" % PM,
             '<div class="stats">' + "".join('<div class="stat"><div class="n">%s</div><p>%s</p></div>' % (n, e(t)) for n, t in [
-                ('303', "Tranches logged, November 9 to 30."),
-                ('$45.8bn', "US investment grade priced in the week of November 16, across 57 tranches."),
-                ('28.6 bps', "Average tightening from first talk to pricing on those deals, where I had both levels."),
-                ('28.0 bps', "The same measure across 47 euro investment grade tranches."),
-                ('7 of 7', "Investment grade bonds I follow that were tighter on November 30 than on November 20."),
-                ('1 of 3', "High yield bonds I follow that still trade below their issue price.")]) + '</div>' +
-            P("Monday the 16th opened with stocks falling and the market still took $12.4 billion. Tuesday was the largest day at $15.2 billion. Schneider Electric sold $10 billion in eight parts that day to pay for PTC. Boston Scientific followed on Thursday with $3 billion and 4.25 billion euros for Penumbra. Both companies said so in their own releases.")),
+                ('%(tranches)s' % PM, "Tranches logged, %(first_day)s to %(as_of)s." % PM),
+                ('$%(usd_ig_bn)sbn' % PM, "US investment grade priced in the week of %(week)s, across %(usd_ig_tranches)s tranches." % PM),
+                ('%(usd_ig_tightening)s bps' % PM, "Average tightening from first talk to pricing on those deals, where I had both levels."),
+                ('%(eur_ig_tightening)s bps' % PM, "The same measure across %(eur_ig_tranches)s euro investment grade tranches." % PM),
+                ('%(ig_tighter)s of %(ig_followed)s' % PM, "Investment grade bonds I follow that were tighter on %(mark_2)s than on %(mark_1)s." % PM),
+                ('%(hy_under_issue)s of %(hy_followed)s' % PM, "High yield bonds I follow that still trade below their issue price.")]) + '</div>' +
+            P("Monday the 16th opened with stocks falling and the market still took $12.4 billion. Tuesday was the largest day at $15.2 billion. Schneider Electric sold $10 billion in eight parts that day to pay for PTC. Boston Scientific followed on Thursday with $3 billion and 4.25 billion euros for Penumbra. Both companies said so in their own releases.",
+              "Not everything cleared. Everforth announced $500 million of senior notes on November 16 to refinance its 2028 bonds and withdrew the deal three days later. Its release gave market conditions as the reason. Investment grade was wide open that week and that high yield deal was not.") +
+            '<p class="note">Numbers as of %(as_of)s.</p>' % PM),
            ("After pricing", "Did they hold it",
-            P("I picked ten of the larger deals and pulled where each one traded on November 20 and again on November 30. The seven investment grade bonds were 4.3 basis points tighter on average the second time. Over about the same days the ICE BofA investment grade index went from 98 to 99, so the new bonds did better than the index.",
-              "The 10 year Treasury fell from 5.15 percent on November 13 to 4.85 on November 25. Most of the price gain on the long bonds is rates and not credit. In high yield, two of the three are above issue and one is still below it.")),
+            P("I picked ten of the larger deals and pulled where each one traded on %(mark_1)s and again on %(mark_2)s. The %(ig_followed)s investment grade bonds were %(ig_avg_move)s basis points tighter on average the second time. Over about the same days the ICE BofA investment grade index went from 98 to 99." % PM,
+              "The 10 year Treasury fell from 5.15 percent on November 13 to 4.85 on November 25. Most of the price gain on the long bonds is rates and not credit. In high yield, two of the three are above issue and one is still below it.",
+              "Ten bonds over ten days is a small sample. I read it as a first look and I will keep adding marks.")),
            ("What I log", "One row a tranche",
             bul(["<b>The deal.</b> Issuer, size, tenor, rank, format and the banks running it.",
                  "<b>The levels.</b> First talk, guidance and the final spread or yield, with the move between them worked out.",
                  "<b>The reason.</b> Use of proceeds where the company has said it, such as an acquisition or a refinancing.",
                  "<b>The market that day.</b> Treasury yields, index spreads and the VIX, so a weak book can be read against the tape.",
-                 "<b>What is still open.</b> Deals stuck at talk for more than a week get flagged. Three were on November 30."])),
+                 "<b>What did not price.</b> Deals stuck at talk for more than a week get flagged, and I look up why."]) +
+            P('At <a href="finsight.html">Finsight</a> I collected order books for a platform. This is my own log. It adds how the bonds traded afterwards and the deals that did not get done.')),
            ("How it is built", "A workbook, by hand",
-            P("An Excel workbook with one row a tranche. The school terminal does not allow exports, so I read the monitor each morning and the rows go in by hand. The stats, the front page and the charts are formulas off the log. Treasury yields, index spreads and the VIX come from FRED. I used Claude to help build the workbook and I checked the numbers myself.")),
+            P("An Excel workbook with one row a tranche. The school terminal does not allow exports, so I read the monitor each morning and the rows go in by hand. The stats, the front page and the charts are formulas off the log. Treasury yields, index spreads and the VIX come from FRED. Coupons and use of proceeds are checked against company releases and SEC filings where there is one. I used Claude to help build the workbook and I checked the numbers myself.")),
            ("What it does not show", "The limits",
             bul(["<b>Order books.</b> Book size and new issue concession are not on the monitor, so cover is blank. That is the next thing to add.",
                  "<b>Every deal.</b> I skip taps and anything under about $50 million. The Asian and euro rows are only as complete as the screen I saw that morning.",
                  "<b>Clean talk.</b> When talk is a range I log the wide end, so the tightening reads a little high.",
                  "<b>A long sample.</b> Three weeks, and one of them was Thanksgiving. It is a log and not a study."])),
            ("Sources", "Where the numbers come from",
-            P("The deal log is typed from a Bloomberg terminal at UMass Lowell. The deal rows and the bond levels stay off this site. What is here is my own counts and averages. Index spreads are ICE BofA series from FRED. Nothing here is investment advice and nothing comes from an employer."))],
+            P("The deal log is typed from a Bloomberg terminal at UMass Lowell. The deal rows and the bond levels stay off this site. What is here is my own counts and averages. Index spreads are ICE BofA series from FRED. The Schneider Electric, Boston Scientific and Everforth details are from their own press releases. Nothing here is investment advice and nothing comes from an employer."))],
           banner=("assets/banners/primary.jpg", "US investment grade priced each day in the week of November 16, and the average move from first talk to pricing. My own tally from the log."))
 
 # ---------- credit toolkit ----------
