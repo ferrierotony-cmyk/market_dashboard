@@ -38,7 +38,19 @@ if(mq&&mq.addEventListener)mq.addEventListener('change',function(e){if(!saved())
 var els=[].filter.call(document.querySelectorAll('.section h2, .group, .cards > li, .figs > li, .photos > li, .mosaic > li, .more'),function(el){return el.getBoundingClientRect().top>window.innerHeight*.9;});
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting||x.boundingClientRect.top<0){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -80px 0px'});
 els.forEach(function(el){el.classList.add('rv');io.observe(el);});})();
-""" % (THEME_DARK, THEME_LIGHT)
+
+(function(){var s=document.querySelector('.sig');var root=document.documentElement;if(!s||!('IntersectionObserver' in window)||!window.requestAnimationFrame)return;
+function still(){return matchMedia('(prefers-reduced-motion: reduce)').matches||root.getAttribute('data-motion')==='off';}if(still())return;
+var ps=[].slice.call(s.querySelectorAll('path'));var ls=ps.map(function(p){return p.getTotalLength();});var tot=ls.reduce(function(a,x){return a+x;},0);if(!tot)return;
+var cs=getComputedStyle(root);var T=parseFloat(cs.getPropertyValue('--duration-signature'))*1000||2400;var lift=parseFloat(cs.getPropertyValue('--duration-pen-lift'))||50;
+var plan=[],at=0;ps.forEach(function(p,i){var d=T*ls[i]/tot;plan.push([at,d]);at+=d+lift;});var end=at-lift;
+var nib=document.createElementNS('http://www.w3.org/2000/svg','circle');nib.setAttribute('class','nib');nib.setAttribute('r','1.8');s.appendChild(nib);
+function pace(k){var e=k<.5?2*k*k:1-(2-2*k)*(2-2*k)/2;return .4*k+.6*e;}
+function drawAt(t){var tip=null;ps.forEach(function(p,i){var a=plan[i][0],d=plan[i][1];var k=t<=a?0:t>=a+d?1:pace((t-a)/d);p.style.strokeDashoffset=1-k;if(t>a&&t<a+d+lift)tip=p.getPointAtLength(ls[i]*k);});
+if(tip&&t<end){nib.setAttribute('cx',tip.x.toFixed(1));nib.setAttribute('cy',tip.y.toFixed(1));nib.classList.add('on');}else nib.classList.remove('on');}
+s.drawAt=drawAt;s.drawEnd=end;s.classList.add('armed');drawAt(0);
+var io=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io.disconnect();if(still()){drawAt(end);return;}
+var t0=null;function step(n){if(t0===null)t0=n;var t=n-t0;if(still())t=end;drawAt(t);if(t<end)requestAnimationFrame(step);}requestAnimationFrame(step);},{threshold:.6});io.observe(s);})();""" % (THEME_DARK, THEME_LIGHT)
 
 
 # The motion switch also turns off the change from page to page.
@@ -292,6 +304,7 @@ HOME_PHOTOS = mosaic([
     ("ccr-elward", "With Nick Elward of Natixis after the CCR fireside chat.", "", "ccr.html"),
     ("fs-fireside", "After our fireside chat, The Future of Trading on Wall Street, November 19.", "", "finance-society.html"),
 ])
+SIGNATURE = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "psky", "signature.svg"), encoding="utf-8").read().strip()
 ABOUT = P(
     "I'm studying finance and marketing at UMass Lowell, with a minor in quantitative economics. I originally came to college focused on marketing because I've always been passionate about sports. But by the end of my sophomore year, I wanted to challenge myself with something more quantitative, so I added finance. The more I learned, the more it clicked.",
     "That interest eventually led me to <a href=\"finsight.html\">Finsight</a>, a platform that tracks new bond deals. I worked with more than 30 syndicate desks, following order books across 15 to 20 deals a day. One example was Alphabet's $25 billion bond offering across ten tranches. A big part of the job was building relationships with bankers and getting information from people who weren't obligated to help me. I had to earn their trust and show them I could add value.",
@@ -328,6 +341,7 @@ index_main = f"""<section class="hero" id="top"><div class="wrap">
   <h2>Recent events</h2>
   {HOME_PHOTOS}
 </div></section>
+<section class="section sign-off"><div class="wrap">{SIGNATURE}</div></section>
 """
 open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(shell("index.html", "Anthony Ferriero",
     "Finance student at UMass Lowell, class of 2027, working in fixed income: credit research, syndicate and debt capital markets. Primary market experience at Finsight, five DCF models with a credit comparison, green bond pricing research, a bond tender tracker and a new issue window dashboard.", index_main))

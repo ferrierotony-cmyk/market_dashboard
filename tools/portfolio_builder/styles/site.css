@@ -224,6 +224,14 @@ html[data-motion="off"] .motion-btn .i-still { opacity: 1; transform: none; filt
 .spark .trend { fill: none; stroke: var(--theme-accent); stroke-width: var(--stroke-trend); }
 .spark .dot { fill: var(--theme-accent); }
 
+/* the sign off. Drawn in stroke by stroke by the script. Without it, or with motion off, it is simply there. */
+.sig { display: block; width: min(100%, var(--signature-width)); height: auto; margin: 0 auto; color: var(--theme-foreground-primary); stroke-width: var(--stroke-signature); }
+.sig.armed path { stroke-dasharray: 1; stroke-dashoffset: 1; }
+.sig .nib { fill: currentColor; stroke: none; opacity: 0; transition: opacity var(--duration-fast) var(--ease-in-out); }
+.sig .nib.on { opacity: 1; }
+html[data-motion="off"] .sig.armed path { stroke-dashoffset: 0 !important; }
+html[data-motion="off"] .sig .nib { display: none; }
+
 /* ---------- sections ---------- */
 .section { padding: 0 0 var(--section-space-lg); }
 .section > .wrap { padding-top: var(--section-space-lg); border-top: var(--border-sm) solid var(--theme-border-primary); }

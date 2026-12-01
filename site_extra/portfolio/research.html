@@ -78,7 +78,19 @@ if(mq&&mq.addEventListener)mq.addEventListener('change',function(e){if(!saved())
 var els=[].filter.call(document.querySelectorAll('.section h2, .group, .cards > li, .figs > li, .photos > li, .mosaic > li, .more'),function(el){return el.getBoundingClientRect().top>window.innerHeight*.9;});
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting||x.boundingClientRect.top<0){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -80px 0px'});
 els.forEach(function(el){el.classList.add('rv');io.observe(el);});})();
-</script>
+
+(function(){var s=document.querySelector('.sig');var root=document.documentElement;if(!s||!('IntersectionObserver' in window)||!window.requestAnimationFrame)return;
+function still(){return matchMedia('(prefers-reduced-motion: reduce)').matches||root.getAttribute('data-motion')==='off';}if(still())return;
+var ps=[].slice.call(s.querySelectorAll('path'));var ls=ps.map(function(p){return p.getTotalLength();});var tot=ls.reduce(function(a,x){return a+x;},0);if(!tot)return;
+var cs=getComputedStyle(root);var T=parseFloat(cs.getPropertyValue('--duration-signature'))*1000||2400;var lift=parseFloat(cs.getPropertyValue('--duration-pen-lift'))||50;
+var plan=[],at=0;ps.forEach(function(p,i){var d=T*ls[i]/tot;plan.push([at,d]);at+=d+lift;});var end=at-lift;
+var nib=document.createElementNS('http://www.w3.org/2000/svg','circle');nib.setAttribute('class','nib');nib.setAttribute('r','1.8');s.appendChild(nib);
+function pace(k){var e=k<.5?2*k*k:1-(2-2*k)*(2-2*k)/2;return .4*k+.6*e;}
+function drawAt(t){var tip=null;ps.forEach(function(p,i){var a=plan[i][0],d=plan[i][1];var k=t<=a?0:t>=a+d?1:pace((t-a)/d);p.style.strokeDashoffset=1-k;if(t>a&&t<a+d+lift)tip=p.getPointAtLength(ls[i]*k);});
+if(tip&&t<end){nib.setAttribute('cx',tip.x.toFixed(1));nib.setAttribute('cy',tip.y.toFixed(1));nib.classList.add('on');}else nib.classList.remove('on');}
+s.drawAt=drawAt;s.drawEnd=end;s.classList.add('armed');drawAt(0);
+var io=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io.disconnect();if(still()){drawAt(end);return;}
+var t0=null;function step(n){if(t0===null)t0=n;var t=n-t0;if(still())t=end;drawAt(t);if(t<end)requestAnimationFrame(step);}requestAnimationFrame(step);},{threshold:.6});io.observe(s);})();</script>
 
 </body>
 </html>

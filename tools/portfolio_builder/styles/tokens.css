@@ -149,6 +149,8 @@
   --color-stage-accent: #f36a1d;
   --color-stage-quiet: #55555c;
   --stroke-trend: 2px;
+  --stroke-signature: 2px;
+  --signature-width: 360px;
   --shadow-bar: 0 4px 24px var(--color-tint-10);
   --figure-max-width: 900px;
   --table-min-width: 860px;
@@ -185,6 +187,8 @@
   --duration-picture: 1s;
   --duration-zoom: 1.5s;
   --duration-drift: 20s;
+  --duration-signature: 2.4s;
+  --duration-pen-lift: 50;
   --stagger-reveal: .12s;
   --distance-reveal: 40px;
   --scale-page-out: .98;
