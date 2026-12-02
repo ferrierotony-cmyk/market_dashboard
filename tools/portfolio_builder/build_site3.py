@@ -183,8 +183,8 @@ CASES = [
     ("bloomberg.html", "Role", "Bloomberg at UMass Lowell", "Terminal Assistant, and captain of the UML trading team.", ("$1M", "virtual book, long only")),
     ("valuation.html", "Competition", "2026 Valuation Challenge", "Discount rate, DCF and LBO for an ESOP sale.", ("16.8%", "cost of capital I built")),
     ("finance-society.html", "Leadership", "UML Finance Society", "President of a 500 member club.", None),
-    ("sales-team.html", "Leadership", "Intercollegiate Sales Team", "Captain. Top four at a national competition.", None),
-    ("consulting.html", "Role", "Mill City Consulting", "Due diligence for a 1931 duckpin alley.", None),
+    ("sales-team.html", "Leadership", "Intercollegiate Sales Team", "Captain. Fourth of 100 at a national competition.", None),
+    ("consulting.html", "Role", "Mill City Consulting", "Due diligence for an 80 year old duckpin alley.", None),
     ("education.html", "Education", "UMass Lowell", "Finance and marketing, May 2027.", None),
     ("skills.html", "Skills", "Tools and certifications", "Bloomberg, R, Stata and Excel.", None),
 ]
@@ -280,7 +280,7 @@ timeline = [
     ("Nov 2026", "Fed Liquidity Lab", "Rules tested against buy and hold. The rules lost, and I published that.", "lab.html"),
     ("Oct 2026", "Media DCF models and credit comps", "Five companies on one template, then a credit comparison.", "media.html"),
     ("Oct 2026 to now", "Tender Tracker", "Bond tenders and exchanges, with published error rates.", "tender.html"),
-    ("Oct 2026 to now", "Captain, Bloomberg Global Trading Challenge", "A million virtual dollars, long only, scored against the WLS index.", "bloomberg.html"),
+    ("Oct to Nov 2026", "Captain, Bloomberg Global Trading Challenge", "A million virtual dollars, long only, scored against the WLS index.", "bloomberg.html"),
     ("Sep 2026 to now", "Bloomberg Terminal Assistant, UMass Lowell", "Training students across 10 classes and pulling data for faculty.", "bloomberg.html"),
     ("Sep to Oct 2026", "2026 Valuation Challenge", "Discount rate, DCF, LBO and comparables. Submitted October 19.", "valuation.html"),
     ("Jun 2026 to now", "Morning Market Dashboard", "An R dashboard that scores the new issue window.", "dashboard.html"),
@@ -288,7 +288,7 @@ timeline = [
     ("Apr 2026 to now", "President, UML Finance Society", "Membership up 200+ to over 500.", "finance-society.html"),
     ("Feb to Apr 2026", "Bloomberg Global Trading Challenge, spring round", "Analyst on the UML team.", "bloomberg.html"),
     ("Dec 2025 to Sep 2026", "Debt Capital Markets Analyst Intern, Finsight", "New issues and 25+ liability management deals, in high yield and investment grade.", "finsight.html"),
-    ("Nov 2025 to now", "Captain, UML Intercollegiate Sales Team", "Top four at the Love's Travel Stops national competition.", "sales-team.html"),
+    ("Nov 2025 to now", "Captain, UML Intercollegiate Sales Team", "Fourth of 100 at the Love's Travel Stops national competition.", "sales-team.html"),
     ("Feb 2024 to now", "Research Analyst, Commonwealth Capital Research", "Rates and credit newsletter for 200 subscribers.", "ccr.html"),
 ]
 tl = '<ol class="tl">' + "".join('<li><span class="when">%s</span><b><a href="%s">%s</a></b><p>%s</p></li>' % (e(w), f, e(t), e(d)) for w, t, d, f in timeline) + "</ol>"
@@ -359,7 +359,7 @@ FIGS = [
     ("fig9_power.png", "How many pairs it would take", "Detecting 5 bps would take about 265 pairs, and 3 bps about 735.", False),
     ("fig10_permutation.png", "A test that does not depend on the model's assumptions", "A mean this large shows up by chance about 31 percent of the time.", False),
     ("fig12_distribution_noise.png", "The 153 gaps, and why the date gap matters", "Noise grows with the time between the two issue dates.", False),
-    ("fig11_specifications.png", "Mean versus robust estimators", "Robust estimators give 3.5 to 4.5 bps. Adding back excluded pairs gives 0.2 to 1.2.", True),
+    ("fig11_specifications.png", "Mean versus robust estimators", "Robust estimators give about 4 to 4.5 bps. Adding back excluded pairs gives 0.2 to 1.2.", True),
     ("fig13_posteriors.png", "What the data say under different starting beliefs", "A skeptic ends at 1.5 bps tighter, a believer at 3.4.", True),
 ]
 figs_html = '<ul class="figs">' + "".join(
@@ -733,7 +733,7 @@ case_page("tender.html", "Tender Tracker", "A daily tracker of bond tender and e
            ("How often it is right", "Nine in ten on type and dates, three in four on securities and caps",
             P("AI reviewers graded it against the filings on releases the rules had never seen. Offer type and dates were right about nine times in ten. Securities and caps were right about three times in four. Nobody has checked these rows by hand.") +
             P("The most common mistake is counting new notes being issued, or notes being redeemed, as the notes targeted. On the period the rules were built on, it found 32 of 33 offer releases. That is a best case. On October 26 I fixed the redeemed notes case and a few grouping errors. Those fixes have not been tested on new filings yet, so I do not claim a new number for them.") +
-            P("The weakness was recall. Through October 26 the search only read Form 8-K exhibits with six phrasings, and it found 17 offers in 90 days. Many issuers never file an 8-K for a tender and issue only a press release. On October 27 I widened the SEC search to 54 phrasings and Form 6-K, added PR Newswire and Bing News as sources, and the same window went to 44 offers. Fourteen more came from issuer sites and wires the script cannot reach, typed in by hand with the source linked and tagged HAND on the page. The accuracy numbers above cover the rules only. They leave out the rows I typed in.")),
+            P("The weakness was recall. Through October 26 the search only read Form 8-K exhibits with six phrasings, and it found 17 offers in 90 days. Many issuers never file an 8-K for a tender and issue only a press release. On October 27 I widened the SEC search to 54 phrasings and Form 6-K, added PR Newswire and Bing News as sources, and the same window went to 45 offers. Fourteen more came from issuer sites and wires the script cannot reach, typed in by hand with the source linked and tagged HAND on the page. The accuracy numbers above cover the rules only. They leave out the rows I typed in.")),
            ("What the data say so far", "Two kinds of tender, and which one a record year produces",
             '<div class="stats">' + "".join('<div class="stat"><div class="n">%s</div><p>%s</p></div>' % (n, e(t)) for n, t in [('35', "Launches read from SEC filings, August 5 to November 3, 2026."), ('4 to 7 days', "To expiration for 21 of the 31 dated launches. None had an early deadline."), ('20 to 22 days', "The slower 9. Seven had an early deadline."), ('$500m', "Median cap across the 18 offers with a dollar cap."), ('9 of 50', "Offers extended or amended after launch."), ('$1.76tn', "US investment grade issuance through October 26, 2026. Bloomberg's count.")]) + '</div>' +
             P("The 14 hand rows are not in these counts. I would want a person to check the caps before anyone traded on them.", "I reran it on November 25 for launches since August 27. Fifteen from SEC filings had dates. Eight ran 4 to 10 weekdays with no early deadline, and seven ran 21 or 22 with one. The two kinds hold. The fast kind went from two thirds to about half.")),
@@ -1031,7 +1031,7 @@ case_page("valuation.html", "2026 Valuation Challenge", "Valuation Analyst on th
                  "<b>The 10 year or the 20 year Treasury.</b> Kroll pairs its 5 percent premium with the 20 year yield, which was 4.65 percent. Using it would have raised the WACC to about 17.2 percent and cut the value by under 3 percent, still inside the range. I used 4.2 percent and should have footnoted the choice.",
                  "<b>Bonding caps leverage harder than I modeled.</b> At 2.5 times EBITDA the contractor's tangible net worth goes negative, which a surety would not accept. A 1.5 times case lowers the LBO ceiling and does not change the conclusion, but it is the more defensible figure."])),
            ("Process", "Three mock presentations and a content freeze",
-            P("We held three mock presentations between September 18 and early October, froze the content on October 9 and recorded on October 10 and 11. My segment ran six minutes fifty in the second mock against a target of four and a half, so I spent the last two weeks cutting the script.",
+            P("We held three mock presentations between September 18 and early October, froze the content on October 9 and recorded on October 10 and 11. My segment ran about seven minutes in the second mock against a target of four and a half, so I spent the last two weeks cutting the script.",
               "The company and the data room are confidential, so the dollar figures stay off this page. The method and the judgment calls are mine."))], banner=("assets/banners/valuation.jpg", "The cost of capital build, from a 4.2 percent risk free rate to a 16.8 percent WACC. Every input here is already on the public slide."))
 open(os.path.join(OUT, "trading.html"), "w", encoding="utf-8").write('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=bloomberg.html"><title>Bloomberg Global Trading Challenge | Anthony Ferriero</title><link rel="canonical" href="bloomberg.html"></head><body><p>Moved to <a href="bloomberg.html">Bloomberg at UMass Lowell</a>.</p></body></html>')
 case_page("finance-society.html", "UML Finance Society", "President of the UML Finance Society since April 2026.",
@@ -1049,17 +1049,17 @@ case_page("finance-society.html", "UML Finance Society", "President of the UML F
                 ("fintech-rooftop", "On the roof of the Boston Fed, Boston Fintech Week, September 22.", ""),
                 ("fintech-career-summit", "Crack the Fintech Career Code, the student panel at the Boston Fed.", ""),
                 ("guest-speaker", "A guest speaker session with Bob Landry of H‑E‑B.", ""),
-                ("babylon-talk", "Babylon to Blockchain, presented by Professor Ravi Jain, September 21.", ""),
+                ("babylon-talk", "From Gold to Tokens, presented by Professor Ravi Jain, September 21.", ""),
                 ("babylon-podium", "Opening the evening.", ""),
                 ("resume-recharge-1", "Resume Recharge, with the Finance Society among the hosts.", ""),
             ])),
            ("Partnerships", "Getting members in rooms they could not get into alone",
-            P("I am working to get UMass Lowell into the Mass Fintech Hub so the Boston Fintech Week tickets come every year. I am also talking with CFA Society Boston about getting members into their events. And I am setting up alumni site visits, starting with a trip to New York."))], banner=("fs-fireside", "After our fireside chat, The Future of Trading on Wall Street, November 19, 2026."))
+            P("I am working to get UMass Lowell into the Mass Fintech Hub so the Boston Fintech Week tickets come every year. I volunteered at CFA Society Boston's financial literacy meetup in November and am working to make UMass Lowell a partner school, so members can get into their events. And I am setting up firm visits. The first is Loomis Sayles in Boston on February 23, 2027, for about 25 students."))], banner=("fs-fireside", "After our fireside chat, The Future of Trading on Wall Street, November 19, 2026."))
 case_page("sales-team.html", "UML Intercollegiate Sales Team", "Captain of the UML Intercollegiate Sales Team since November 2025.",
           "Leadership", "Intercollegiate Sales Team", "Captain. November 2025 to now.",
-          "The team placed in the top four at a national competition. I captain the team and lead preparation on pitching and handling objections.",
+          "I placed fourth of 100 at a national competition. I captain the team and lead preparation on pitching and handling objections.",
           [("Results", "Where the team placed",
-            bul(["Love's Travel Stops national sales competition, Oklahoma City. The team placed in the top four.",
+            bul(["Love's Travel Stops national sales competition, Oklahoma City. I placed fourth of 100.",
                  "March 26, 2026. Fourth in Speed Sell at the Challenger Sales Institute invitational, with two UMass Lowell placings that day."])),
            ("What I run", "Prep and the sponsor list",
             P("I lead preparation on pitching and objection handling. I also keep the list of competitions and sponsors we bring to our advisors each year.")),
@@ -1081,9 +1081,9 @@ case_page("ccr.html", "Commonwealth Capital Research", "Research Analyst at Comm
             P("The newsletter's rates section follows the shape of this curve and the credit spreads on top of it. The inversion that began in 2022, and the way it unwound, has been my main subject for two years."))], banner=("ccr-elward", "With Nick Elward of Natixis after the Commonwealth Capital Research fireside chat."))
 case_page("consulting.html", "Mill City Consulting", "Research and due diligence for a UMass Lowell student consulting client.",
           "Role", "Mill City Consulting", "Research and due diligence lead. UMass Lowell student consulting group.",
-          "The client was a six lane duckpin bowling alley that has been open since 1931, with new owners and no financial system.",
+          "The client was a six lane duckpin bowling alley that has been open for more than 80 years, with new owners and no financial system.",
           [("In short", "In short",
-            story("Can two new owners run a 1931 duckpin alley with no books?",
+            story("Can two new owners run an 80 year old duckpin alley with no books?",
                   "Owner interviews, revenue by line, and a question bank I wrote.",
                   "Leagues were about 87 percent of revenue, parties 9, food and drink 4. The risk was the pinsetters.",
                   "A subscription business with one point of failure.")),
@@ -1105,7 +1105,7 @@ case_page("education.html", "Education", "Business Administration at UMass Lowel
 case_page("skills.html", "Skills", "Tools, models and data skills.",
           "Skills", "Tools and certifications", "Terminal, code, models and AI tools.",
           "What I use to read the bond market and to build and test the work on this site.",
-          [("Technical", "Tools and data", pills(["Bloomberg Terminal", "BQL", "SRCH, YAS, DES, GC", "Refinitiv", "R", "Stata", "Excel", "DCF and LBO modeling", "SEC filings"])),
+          [("Technical", "Tools and data", pills(["Bloomberg Terminal", "BQL", "SRCH, YAS, DES, GC", "Refinitiv", "R", "Python", "Stata", "Excel", "DCF and LBO modeling", "SEC filings"])),
            ("Certifications", "Credentials", pills(["Capital Markets and Securities Analyst, CMSA", "Bloomberg Finance Fundamentals", "Spreadsheet Analysis"])),
            ("AI tools", "How I use them", pills(["Claude", "ChatGPT", "Microsoft Copilot", "Google Gemini"]) +
             P("I use Claude to help write and debug code and to screen first pass matches in the research. I test the results myself before relying on them."))], banner=("assets/banners/skills.jpg", "The screens and tools behind the work on this site."))
