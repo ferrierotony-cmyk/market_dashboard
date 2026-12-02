@@ -1,7 +1,7 @@
 {
-  "as_of": "November 30, 2026",
+  "as_of": "December 2, 2026",
   "first_day": "November 9",
-  "tranches": 303,
+  "tranches": 340,
   "week": "November 16",
   "usd_ig_bn": "45.8",
   "usd_ig_tranches": 57,
@@ -14,5 +14,9 @@
   "mark_1": "November 20",
   "mark_2": "November 30",
   "hy_followed": 3,
-  "hy_under_issue": 1
+  "hy_under_issue": 1,
+  "dec1_usd_bn": "8.05",
+  "dec1_usd_tranches": 11,
+  "dec1_usd_tightening": "22.8",
+  "dec1_ex_chrw": "27.3"
 }
