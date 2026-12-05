@@ -1,0 +1,249 @@
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22cash%20tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange=custom&star
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22cash%20tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange=custom&star
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22cash%20tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange=custom&star
+query "cash tender offer" "notes" -> unique hits so far 50
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22cash%20tender%20offers%22%20%22notes%22&forms=8-K,6-K&dateRange=custom&sta
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22cash%20tender%20offers%22%20%22notes%22&forms=8-K,6-K&dateRange=custom&sta
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22cash%20tender%20offers%22%20%22notes%22&forms=8-K,6-K&dateRange=custom&sta
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22cash%20tender%20offers%22%20%22notes%22&forms=8-K,6-K&dateRange=custom&sta
+query "cash tender offers" "notes" -> unique hits so far 50
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22senior%20notes%22&forms=8-K,6-K&dateRange=custom&st
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22senior%20notes%22&forms=8-K,6-K&dateRange=custom&st
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22senior%20notes%22&forms=8-K,6-K&dateRange=custom&st
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22senior%20notes%22&forms=8-K,6-K&dateRange=custom&st
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22senior%20notes%22&forms=8-K,6-K&dateRange=custom&st
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22senior%20notes%22&forms=8-K,6-K&dateRange=custom&st
+query "tender offer" "senior notes" -> unique hits so far 227
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offers%22%20%22senior%20notes%22&forms=8-K,6-K&dateRange=custom&s
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offers%22%20%22senior%20notes%22&forms=8-K,6-K&dateRange=custom&s
+query "tender offers" "senior notes" -> unique hits so far 256
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22notes%20due%22&forms=8-K,6-K&dateRange=custom&start
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22notes%20due%22&forms=8-K,6-K&dateRange=custom&start
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22notes%20due%22&forms=8-K,6-K&dateRange=custom&start
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22notes%20due%22&forms=8-K,6-K&dateRange=custom&start
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22notes%20due%22&forms=8-K,6-K&dateRange=custom&start
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22notes%20due%22&forms=8-K,6-K&dateRange=custom&start
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22notes%20due%22&forms=8-K,6-K&dateRange=custom&start
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%22%20%22notes%20due%22&forms=8-K,6-K&dateRange=custom&start
+query "tender offer" "notes due" -> unique hits so far 301
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offers%22%20%22notes%20due%22&forms=8-K,6-K&dateRange=custom&star
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offers%22%20%22notes%20due%22&forms=8-K,6-K&dateRange=custom&star
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offers%22%20%22notes%20due%22&forms=8-K,6-K&dateRange=custom&star
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offers%22%20%22notes%20due%22&forms=8-K,6-K&dateRange=custom&star
+query "tender offers" "notes due" -> unique hits so far 301
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%22%20%22expiration%22%20%22notes%22&forms=8-K,6-K&dateRange
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%22%20%22expiration%22%20%22notes%22&forms=8-K,6-K&dateRange
+query "early tender" "expiration" "notes" -> unique hits so far 320
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%20date%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09-06
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%20date%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09-06
+query "early tender date" -> unique hits so far 320
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%20deadline%22&forms=8-K,6-K&dateRange=custom&startdt=2026-0
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%20deadline%22&forms=8-K,6-K&dateRange=custom&startdt=2026-0
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%20deadline%22&forms=8-K,6-K&dateRange=custom&startdt=2026-0
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%20deadline%22&forms=8-K,6-K&dateRange=custom&startdt=2026-0
+query "early tender deadline" -> unique hits so far 320
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%20premium%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%20premium%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%20premium%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%20premium%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09
+query "early tender premium" -> unique hits so far 320
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%20payment%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%20payment%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20tender%20payment%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09
+query "early tender payment" -> unique hits so far 320
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20participation%20payment%22&forms=8-K,6-K&dateRange=custom&startdt=
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20participation%20payment%22&forms=8-K,6-K&dateRange=custom&startdt=
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20participation%20payment%22&forms=8-K,6-K&dateRange=custom&startdt=
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20participation%20payment%22&forms=8-K,6-K&dateRange=custom&startdt=
+query "early participation payment" -> unique hits so far 320
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20participation%20date%22&forms=8-K,6-K&dateRange=custom&startdt=202
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20participation%20date%22&forms=8-K,6-K&dateRange=custom&startdt=202
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20participation%20date%22&forms=8-K,6-K&dateRange=custom&startdt=202
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20participation%20date%22&forms=8-K,6-K&dateRange=custom&startdt=202
+query "early participation date" -> unique hits so far 320
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22exchange%20offer%22%20%22notes%22&forms=8-K,6-K&dateRang
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22exchange%20offer%22%20%22notes%22&forms=8-K,6-K&dateRang
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22exchange%20offer%22%20%22notes%22&forms=8-K,6-K&dateRang
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22exchange%20offer%22%20%22notes%22&forms=8-K,6-K&dateRang
+query "announces" "exchange offer" "notes" -> unique hits so far 320
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22exchange%20offers%22%20%22notes%22&forms=8-K,6-K&dateRan
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22exchange%20offers%22%20%22notes%22&forms=8-K,6-K&dateRan
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22exchange%20offers%22%20%22notes%22&forms=8-K,6-K&dateRan
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22exchange%20offers%22%20%22notes%22&forms=8-K,6-K&dateRan
+query "announces" "exchange offers" "notes" -> unique hits so far 320
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22offer%20to%20exchange%22%20%22notes%22&forms=8-K,6-K&dateRange=custom&star
+query "offer to exchange" "notes" -> unique hits so far 366
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22offers%20to%20exchange%22%20%22notes%22&forms=8-K,6-K&dateRange=custom&sta
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22offers%20to%20exchange%22%20%22notes%22&forms=8-K,6-K&dateRange=custom&sta
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22offers%20to%20exchange%22%20%22notes%22&forms=8-K,6-K&dateRange=custom&sta
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22offers%20to%20exchange%22%20%22notes%22&forms=8-K,6-K&dateRange=custom&sta
+query "offers to exchange" "notes" -> unique hits so far 366
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22exchange%20offer%22%20%22consent%20solicitation%22&forms=8-K,6-K&dateRange
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22exchange%20offer%22%20%22consent%20solicitation%22&forms=8-K,6-K&dateRange
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22exchange%20offer%22%20%22consent%20solicitation%22&forms=8-K,6-K&dateRange
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22exchange%20offer%22%20%22consent%20solicitation%22&forms=8-K,6-K&dateRange
+query "exchange offer" "consent solicitation" -> unique hits so far 366
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22exchange%20offers%22%20%22consent%20solicitations%22&forms=8-K,6-K&dateRan
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22exchange%20offers%22%20%22consent%20solicitations%22&forms=8-K,6-K&dateRan
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22exchange%20offers%22%20%22consent%20solicitations%22&forms=8-K,6-K&dateRan
+query "exchange offers" "consent solicitations" -> unique hits so far 385
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22tender%20offer%22%20%22any%20and%20all%22&forms=8-K,6-K&
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22tender%20offer%22%20%22any%20and%20all%22&forms=8-K,6-K&
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22tender%20offer%22%20%22any%20and%20all%22&forms=8-K,6-K&
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22tender%20offer%22%20%22any%20and%20all%22&forms=8-K,6-K&
+query "announces" "tender offer" "any and all" -> unique hits so far 385
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22any%20and%20all%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&s
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22any%20and%20all%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&s
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22any%20and%20all%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&s
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22any%20and%20all%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&s
+query "any and all" "tender offer" -> unique hits so far 385
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22any%20and%20all%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=custom&
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22any%20and%20all%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=custom&
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22any%20and%20all%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=custom&
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22any%20and%20all%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=custom&
+query "any and all" "tender offers" -> unique hits so far 385
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22tender%20offers%22%20%22notes%22&forms=8-K,6-K&dateRange
+query "announces" "tender offers" "notes" -> unique hits so far 399
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange=
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange=
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange=
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange=
+query "announces" "tender offer" "notes" -> unique hits so far 399
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22offer%20to%20purchase%22%20%22notes%22&forms=8-K,6-K&dat
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22offer%20to%20purchase%22%20%22notes%22&forms=8-K,6-K&dat
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22offer%20to%20purchase%22%20%22notes%22&forms=8-K,6-K&dat
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22announces%22%20%22offer%20to%20purchase%22%20%22notes%22&forms=8-K,6-K&dat
+query "announces" "offer to purchase" "notes" -> unique hits so far 399
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22offer%20to%20purchase%20for%20cash%22&forms=8-K,6-K&dateRange=custom&start
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22offer%20to%20purchase%20for%20cash%22&forms=8-K,6-K&dateRange=custom&start
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22offer%20to%20purchase%20for%20cash%22&forms=8-K,6-K&dateRange=custom&start
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22offer%20to%20purchase%20for%20cash%22&forms=8-K,6-K&dateRange=custom&start
+query "offer to purchase for cash" -> unique hits so far 399
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22offers%20to%20purchase%20for%20cash%22&forms=8-K,6-K&dateRange=custom&star
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22offers%20to%20purchase%20for%20cash%22&forms=8-K,6-K&dateRange=custom&star
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22offers%20to%20purchase%20for%20cash%22&forms=8-K,6-K&dateRange=custom&star
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22offers%20to%20purchase%20for%20cash%22&forms=8-K,6-K&dateRange=custom&star
+query "offers to purchase for cash" -> unique hits so far 399
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%20consideration%22&forms=8-K,6-K&dateRange=custom&startdt=2
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%20consideration%22&forms=8-K,6-K&dateRange=custom&startdt=2
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%20consideration%22&forms=8-K,6-K&dateRange=custom&startdt=2
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20offer%20consideration%22&forms=8-K,6-K&dateRange=custom&startdt=2
+query "tender offer consideration" -> unique hits so far 399
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22total%20consideration%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=cu
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22total%20consideration%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=cu
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22total%20consideration%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=cu
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22total%20consideration%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=cu
+query "total consideration" "tender offer" -> unique hits so far 399
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22total%20consideration%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=c
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22total%20consideration%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=c
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22total%20consideration%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=c
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22total%20consideration%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=c
+query "total consideration" "tender offers" -> unique hits so far 399
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20cap%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09-06&enddt=20
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20cap%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09-06&enddt=20
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20cap%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09-06&enddt=20
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22tender%20cap%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09-06&enddt=20
+query "tender cap" -> unique hits so far 399
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22maximum%20tender%20amount%22&forms=8-K,6-K&dateRange=custom&startdt=2026-0
+query "maximum tender amount" -> unique hits so far 403
+query "aggregate maximum tender" -> unique hits so far 403
+query "maximum aggregate purchase price" -> unique hits so far 409
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22results%20of%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&star
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22results%20of%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&star
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22results%20of%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&star
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22results%20of%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&star
+query "results of" "tender offer" -> unique hits so far 409
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22results%20of%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=custom&sta
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22results%20of%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=custom&sta
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22results%20of%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=custom&sta
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22results%20of%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=custom&sta
+query "results of" "tender offers" -> unique hits so far 448
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22expiration%22%20%22tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22expiration%22%20%22tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22expiration%22%20%22tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22expiration%22%20%22tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange
+query "expiration" "tender offer" "notes" -> unique hits so far 448
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22expiration%22%20%22tender%20offers%22%20%22notes%22&forms=8-K,6-K&dateRang
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22expiration%22%20%22tender%20offers%22%20%22notes%22&forms=8-K,6-K&dateRang
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22expiration%22%20%22tender%20offers%22%20%22notes%22&forms=8-K,6-K&dateRang
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22expiration%22%20%22tender%20offers%22%20%22notes%22&forms=8-K,6-K&dateRang
+query "expiration" "tender offers" "notes" -> unique hits so far 448
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22final%20results%22%20%22tender%22&forms=8-K,6-K&dateRange=custom&startdt=2
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22final%20results%22%20%22tender%22&forms=8-K,6-K&dateRange=custom&startdt=2
+query "final results" "tender" -> unique hits so far 484
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22extends%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&startdt=2
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22extends%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&startdt=2
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22extends%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&startdt=2
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22extends%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&startdt=2
+query "extends" "tender offer" -> unique hits so far 484
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22extends%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=custom&startdt=
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22extends%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=custom&startdt=
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22extends%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=custom&startdt=
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22extends%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=custom&startdt=
+query "extends" "tender offers" -> unique hits so far 484
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22extends%22%20%22exchange%20offer%22&forms=8-K,6-K&dateRange=custom&startdt
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22extends%22%20%22exchange%20offer%22&forms=8-K,6-K&dateRange=custom&startdt
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22extends%22%20%22exchange%20offer%22&forms=8-K,6-K&dateRange=custom&startdt
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22extends%22%20%22exchange%20offer%22&forms=8-K,6-K&dateRange=custom&startdt
+query "extends" "exchange offer" -> unique hits so far 484
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22commencement%20of%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22commencement%20of%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22commencement%20of%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22commencement%20of%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22commencement%20of%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22commencement%20of%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom
+query "commencement of" "tender offer" -> unique hits so far 754
+query "commencement of" "tender offers" -> unique hits so far 795
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22commenced%22%20%22tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange=
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22commenced%22%20%22tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange=
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22commenced%22%20%22tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange=
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22commenced%22%20%22tender%20offer%22%20%22notes%22&forms=8-K,6-K&dateRange=
+query "commenced" "tender offer" "notes" -> unique hits so far 795
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22debentures%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&startd
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22debentures%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&startd
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22debentures%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&startd
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22debentures%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&startd
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22debentures%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&startd
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22debentures%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&startd
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22debentures%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&startd
+query "debentures" "tender offer" -> unique hits so far 1006
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22acceptance%20priority%20level%22&forms=8-K,6-K&dateRange=custom&startdt=20
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22acceptance%20priority%20level%22&forms=8-K,6-K&dateRange=custom&startdt=20
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22acceptance%20priority%20level%22&forms=8-K,6-K&dateRange=custom&startdt=20
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22acceptance%20priority%20level%22&forms=8-K,6-K&dateRange=custom&startdt=20
+query "acceptance priority level" -> unique hits so far 1006
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22waterfall%22%20%22tender%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22waterfall%22%20%22tender%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22waterfall%22%20%22tender%22&forms=8-K,6-K&dateRange=custom&startdt=2026-09
+query "waterfall" "tender" -> unique hits so far 1080
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22dealer%20manager%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22dealer%20manager%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22dealer%20manager%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22dealer%20manager%22%20%22tender%20offer%22&forms=8-K,6-K&dateRange=custom&
+query "dealer manager" "tender offer" -> unique hits so far 1080
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22dealer%20managers%22%20%22tender%20offers%22&forms=8-K,6-K&dateRange=custo
+query "dealer managers" "tender offers" -> unique hits so far 1080
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22dealer%20manager%22%20%22exchange%20offer%22&forms=8-K,6-K&dateRange=custo
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22dealer%20manager%22%20%22exchange%20offer%22&forms=8-K,6-K&dateRange=custo
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22dealer%20manager%22%20%22exchange%20offer%22&forms=8-K,6-K&dateRange=custo
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22dealer%20manager%22%20%22exchange%20offer%22&forms=8-K,6-K&dateRange=custo
+query "dealer manager" "exchange offer" -> unique hits so far 1080
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22information%20agent%22%20%22tender%22&forms=8-K,6-K&dateRange=custom&start
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22information%20agent%22%20%22tender%22&forms=8-K,6-K&dateRange=custom&start
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22information%20agent%22%20%22tender%22&forms=8-K,6-K&dateRange=custom&start
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22information%20agent%22%20%22tender%22&forms=8-K,6-K&dateRange=custom&start
+query "information agent" "tender" -> unique hits so far 1080
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22consent%20solicitation%22%20%22consent%20payment%22%20%22notes%22&forms=8-
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22consent%20solicitation%22%20%22consent%20payment%22%20%22notes%22&forms=8-
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22consent%20solicitation%22%20%22consent%20payment%22%20%22notes%22&forms=8-
+query "consent solicitation" "consent payment" "notes" -> unique hits so far 1083
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22consent%20solicitation%20statement%22&forms=8-K,6-K&dateRange=custom&start
+query "consent solicitation statement" -> unique hits so far 1129
+total unique documents 1129
+press release style documents 398 of 1129
+fetched 1 of 398
+fetched 101 of 398
+HTTP 504 https://www.sec.gov/Archives/edgar/data/1825248/000121390026114378/ea0310221-8k_franklin.htm
+fetched 201 of 398
+fetched 301 of 398
+cached 398 documents
