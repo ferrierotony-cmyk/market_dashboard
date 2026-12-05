@@ -98,6 +98,6 @@ if(tip&&t<end){nib.setAttribute('cx',tip.x.toFixed(1));nib.setAttribute('cy',tip
 s.drawAt=drawAt;s.drawEnd=end;s.classList.add('armed');drawAt(0);
 var io=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;io.disconnect();if(still()){drawAt(end);return;}
 var t0=null;function step(n){if(t0===null)t0=n;var t=n-t0;if(still())t=end;drawAt(t);if(t<end)requestAnimationFrame(step);}requestAnimationFrame(step);},{threshold:.6});io.observe(s);})();</script>
-<script src="live.js" defer></script>
+<script src="live.js" defer></script><script type="module" src="home3d.js"></script>
 </body>
 </html>

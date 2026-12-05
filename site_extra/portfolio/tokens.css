@@ -189,6 +189,16 @@
   --duration-drift: 20s;
   --duration-signature: 2.4s;
   --duration-pen-lift: 50;
+
+  /* home page 3D: the yield surface behind the hero and the tilt on work tiles. home3d.js reads --tilt-max as degrees. */
+  --hero-3d-opacity: 1;
+  --hero-3d-fade-top: 58%;
+  --hero-3d-fade-bottom: 96%;
+  --tilt-max: 4;
+  --tilt-perspective: 900px;
+  --glare-strength: 14%;
+  --glare-reach: 60%;
+  --glare-center: 50%;
   --stagger-reveal: .12s;
   --distance-reveal: 40px;
   --scale-page-out: .98;

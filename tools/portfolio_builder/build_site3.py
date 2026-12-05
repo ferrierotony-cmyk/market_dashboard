@@ -70,6 +70,7 @@ def shell(fname, title, desc, main):
     name, nav = link(*NAV[0]).replace("<li>", "").replace("</li>", ""), "".join(link(f, l) for f, l in NAV[1:])
     pageurl = "" if fname == "index.html" else fname
     live = '<script src="live.js" defer></script>' if "data-live=" in main else ""
+    if fname == "index.html": live += '<script type="module" src="home3d.js"></script>'
     full_title = "Anthony Ferriero" if fname == "index.html" else "%s | Anthony Ferriero" % title
     return f"""<!doctype html>
 <html lang="en">
@@ -1133,6 +1134,7 @@ case_page("leadership.html", "Leadership", "Finance Society and Sales Team leade
            ("Photos", "With the teams", photos([("fintech-rooftop-2", "Boston Fintech Week, on the roof of the Boston Fed.", ""), ("resume-recharge-2", "Resume Recharge, with the Finance Society and campus partners.", ""), ("club-fair", "The involvement fair table in the Honors College.", ""), ("fs-social", "Members at a Finance Society event.", ""), ("fs-lunch", "At a Finance Society event with a member.", "")]))], banner=("fs-group", "The Finance Society at an event by the water."))
 
 open(os.path.join(OUT, "live.js"), "w", encoding="utf-8", newline="\n").write(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "psky", "live.js"), encoding="utf-8").read())
+open(os.path.join(OUT, "home3d.js"), "w", encoding="utf-8", newline="\n").write(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "psky", "home3d.js"), encoding="utf-8").read())
 open(os.path.join(OUT, "tokens.css"), "w", encoding="utf-8", newline="\n").write(TOKENS_CSS)
 open(os.path.join(OUT, "style.css"), "w", encoding="utf-8", newline="\n").write(SITE_CSS + focal_css() + vt_css())
 print("built", sorted(os.listdir(OUT)))

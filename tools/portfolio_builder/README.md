@@ -6,7 +6,7 @@ Rebuild from the repo root:
 
     mkdir /tmp/pf && cp -r site_extra/portfolio/assets /tmp/pf/
     python3 tools/portfolio_builder/build_site3.py /tmp/pf
-    cp /tmp/pf/*.html /tmp/pf/tokens.css /tmp/pf/style.css site_extra/portfolio/
+    cp /tmp/pf/*.html /tmp/pf/tokens.css /tmp/pf/style.css /tmp/pf/live.js /tmp/pf/home3d.js site_extra/portfolio/
 
 Check that git diff shows only the pages you meant to change, then push to public-live. A push deploys GitHub Pages and Vercel.
 
@@ -24,3 +24,7 @@ mk_tender_banner.py redraws the Tender Tracker banner and thumbnail from the ten
 Motion uses the duration, easing, distance and blur tokens in styles/tokens.css. The scale follows transitions.dev by Jakub Antalik. A case file picture travels from its tile to its page through a class from vt, and the build adds the matching rule to the end of style.css.
 
 primary_stats.json holds the numbers on the Primary Market Monitor page. Copy them from the workbook's Stats and Secondary tabs, then rebuild. mk_primary_banner.py redraws its banner and thumbnail.
+
+## Home page 3D
+
+psky/home3d.js runs on the home page only. It draws a yield surface behind the hero with Three.js, loaded from jsdelivr after the page, and tilts the work tiles toward the pointer. The surface is a drawn Nelson Siegel shape, not market data. It takes its colours from the theme tokens, holds still when motion is off or reduced, pauses when the hero is off screen, and is skipped on screens under 640 px wide and on Save Data. Without WebGL or the download, the page is unchanged. Its sizes live in tokens.css under home page 3D.
