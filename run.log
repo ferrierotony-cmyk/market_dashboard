@@ -1,0 +1,34 @@
+[2026-12-05 10:09:11] ==== dashboard build (morning) started in /home/runner/work/market_dashboard/market_dashboard ==== 
+[2026-12-05 10:09:12] FRED: 49 series 
+[2026-12-05 10:09:47] Treasury.gov: fetched, curve through 2026-12-03 
+[2026-12-05 10:09:47] Yahoo daily: 527 symbols (parallel) 
+[2026-12-05 10:09:53] Yahoo daily: 527 fetched, 0 from cache, 0 failed 
+[2026-12-05 10:09:53] Yahoo candles: 24 detail symbols (intraday + weekly bars) 
+[2026-12-05 10:10:22]   Cboe TLT: failed 
+[2026-12-05 10:10:29]   Cboe LQD: failed 
+[2026-12-05 10:10:35]   Cboe HYG: failed 
+[2026-12-05 10:10:41]   Cboe T: failed 
+[2026-12-05 10:10:47]   Cboe VZ: failed 
+[2026-12-05 10:10:54]   Cboe DIS: failed 
+[2026-12-05 10:11:00]   Cboe AMZN: failed 
+[2026-12-05 10:11:06]   Cboe CCL: failed 
+[2026-12-05 10:11:12]   Cboe F: failed 
+[2026-12-05 10:11:18]   Cboe XOM: failed 
+[2026-12-05 10:11:25]   Cboe BAC: failed 
+[2026-12-05 10:11:31]   Cboe JPM: failed 
+[2026-12-05 10:11:37]   Cboe JNJ: failed 
+[2026-12-05 10:11:43]   Cboe PFE: failed 
+[2026-12-05 10:11:49]   Cboe BA: failed 
+[2026-12-05 10:11:56]   Cboe AAPL: failed 
+[2026-12-05 10:12:02]   Cboe MSFT: failed 
+[2026-12-05 10:12:08]   Cboe NVDA: failed 
+[2026-12-05 10:12:08] Market universe: Nasdaq screener 
+[2026-12-05 10:12:09]   5573 common stocks from Nasdaq screener 
+[2026-12-05 10:12:09] Market universe: Yahoo quotes for 5573 symbols in batches of 200 
+[2026-12-05 10:12:27]   5573 of 5573 quoted 
+[2026-12-05 10:12:27] FRED calendar: 738 release dates 
+[2026-12-05 10:12:27] FRED calendar: no release named 'Employment Situation' in the next 45 days. Closest FRED names: Unemployment Insurance Weekly Claims Report | State Unemployment Insurance Weekly Claims Report | State and Metro Area Employment, Hours, and Earnings | State Employment and Unemployment | Texas Employment Data 
+[2026-12-05 10:12:27] FRED calendar: no release named 'Employment Cost Index' in the next 45 days. Closest FRED names: Unemployment Insurance Weekly Claims Report | State Unemployment Insurance Weekly Claims Report | State and Metro Area Employment, Hours, and Earnings | State Employment and Unemployment | Texas Employment Data 
+[2026-12-05 10:12:30] Alert rules: 21 enabled, 23 fired 
+[2026-12-05 10:12:36] Built /home/runner/work/market_dashboard/market_dashboard/output/market_dashboard.html  (window: SELECTIVE, health: 73 STABLE, alerts: 33) 
+[2026-12-05 10:12:36] ==== finished OK ==== 
