@@ -30,12 +30,11 @@ HUBS = ("projects.html", "experience.html", "leadership.html", "education.html",
 HEAD_FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
               '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&display=swap">')
 JS = """(function(){var mb=document.getElementById('motion-btn');if(!mb)return;var root=document.documentElement;function sync(){var off=root.getAttribute('data-motion')==='off';mb.setAttribute('aria-pressed',off?'true':'false');mb.setAttribute('aria-label',off?'Turn motion on':'Turn motion off');}sync();mb.addEventListener('click',function(){var off=root.getAttribute('data-motion')==='off';if(off){root.removeAttribute('data-motion');}else{root.setAttribute('data-motion','off');}try{localStorage.setItem('af-motion',off?'on':'off');}catch(e){}sync();});})();
-(function(){var bs=[].slice.call(document.querySelectorAll('.mode button'));var root=document.documentElement;var mq=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):null;function saved(){try{return localStorage.getItem('af-theme');}catch(e){return null;}}
+(function(){var bs=[].slice.call(document.querySelectorAll('.mode button[data-mode]'));var root=document.documentElement;function saved(){try{return localStorage.getItem('af-theme');}catch(e){return null;}}
 function set(t){root.setAttribute('data-theme',t);bs.forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-mode')===t?'true':'false');});var m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content',t==='dark'?'%s':'%s');}
-set(root.getAttribute('data-theme')==='dark'?'dark':'light');bs.forEach(function(x){x.addEventListener('click',function(){var t=x.getAttribute('data-mode');set(t);try{localStorage.setItem('af-theme',t);}catch(e){}var o=bs.filter(function(y){return y!==x;})[0];if(o&&!x.offsetParent)o.focus();});});
-if(mq&&mq.addEventListener)mq.addEventListener('change',function(e){if(!saved())set(e.matches?'dark':'light');});})();
+set(root.getAttribute('data-theme')==='dark'?'dark':'light');bs.forEach(function(x){x.addEventListener('click',function(){var t=x.getAttribute('data-mode');set(t);try{localStorage.setItem('af-theme',t);}catch(e){}var o=bs.filter(function(y){return y!==x;})[0];if(o&&!x.offsetParent)o.focus();});});})();
 (function(){if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches||document.documentElement.getAttribute('data-motion')==='off')return;
-var els=[].filter.call(document.querySelectorAll('.section h2, .group, .cards > li, .figs > li, .photos > li, .mosaic > li, .more'),function(el){return el.getBoundingClientRect().top>window.innerHeight*.9;});
+var els=[].filter.call(document.querySelectorAll('.section > .wrap, .group, .cards > li, .figs > li, .photos > li, .mosaic > li, .more'),function(el){return el.getBoundingClientRect().top>window.innerHeight*.9;});
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting||x.boundingClientRect.top<0){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -80px 0px'});
 els.forEach(function(el){el.classList.add('rv');io.observe(el);});})();
 
@@ -70,15 +69,15 @@ def shell(fname, title, desc, main):
     name, nav = link(*NAV[0]).replace("<li>", "").replace("</li>", ""), "".join(link(f, l) for f, l in NAV[1:])
     pageurl = "" if fname == "index.html" else fname
     live = '<script src="live.js" defer></script>' if "data-live=" in main else ""
-    if fname == "index.html": live += '<script type="module" src="home3d.js"></script>'
+    live += '<script type="module" src="scene3d.js"></script>'
     full_title = "Anthony Ferriero" if fname == "index.html" else "%s | Anthony Ferriero" % title
     return f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="{THEME_LIGHT}">
-<script>(function(){{var t=null;try{{t=localStorage.getItem('af-theme');}}catch(e){{}}if(t!=='dark'&&t!=='light'){{t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';}}document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content',t==='dark'?'{THEME_DARK}':'{THEME_LIGHT}');}})();</script>
+<meta name="theme-color" content="{THEME_DARK}">
+<script>(function(){{var t=null;try{{t=localStorage.getItem('af-theme');}}catch(e){{}}if(t!=='dark'&&t!=='light'){{t='dark';}}document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content',t==='dark'?'{THEME_DARK}':'{THEME_LIGHT}');}})();</script>
 <script>try{{if(localStorage.getItem('af-motion')==='off')document.documentElement.setAttribute('data-motion','off');}}catch(e){{}}</script>
 <title>{e(full_title)}</title>
 <meta name="description" content="{e(desc)}">
@@ -103,7 +102,7 @@ def shell(fname, title, desc, main):
 </head>
 <body class="{'home' if fname == 'index.html' else 'inner'}">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head"><div class="bar"><nav class="bar-nav" aria-label="Main"><span class="nav name">{name}</span><ul class="nav">{nav}</ul></nav><div class="nav mode" role="group" aria-label="Color mode"><button type="button" data-mode="light" aria-label="Light mode" aria-pressed="true" title="Light mode"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><button type="button" data-mode="dark" aria-label="Dark mode" aria-pressed="false" title="Dark mode"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></div></div></header>
+<header class="site-head"><div class="bar"><nav class="bar-nav" aria-label="Main"><span class="nav name">{name}</span><ul class="nav">{nav}</ul></nav><div class="nav mode" role="group" aria-label="Display"><button type="button" data-mode="light" aria-label="Light mode" aria-pressed="true" title="Light mode"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><button type="button" data-mode="dark" aria-label="Dark mode" aria-pressed="false" title="Dark mode"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button type="button" class="scene-btn" id="scene-btn" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M12 22V12M21 7l-9 5-9-5"/></svg><span class="scene-name">3D</span></button></div></div></header>
 <main id="main">
 {main}
 </main>
@@ -1134,7 +1133,7 @@ case_page("leadership.html", "Leadership", "Finance Society and Sales Team leade
            ("Photos", "With the teams", photos([("fintech-rooftop-2", "Boston Fintech Week, on the roof of the Boston Fed.", ""), ("resume-recharge-2", "Resume Recharge, with the Finance Society and campus partners.", ""), ("club-fair", "The involvement fair table in the Honors College.", ""), ("fs-social", "Members at a Finance Society event.", ""), ("fs-lunch", "At a Finance Society event with a member.", "")]))], banner=("fs-group", "The Finance Society at an event by the water."))
 
 open(os.path.join(OUT, "live.js"), "w", encoding="utf-8", newline="\n").write(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "psky", "live.js"), encoding="utf-8").read())
-open(os.path.join(OUT, "home3d.js"), "w", encoding="utf-8", newline="\n").write(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "psky", "home3d.js"), encoding="utf-8").read())
+open(os.path.join(OUT, "scene3d.js"), "w", encoding="utf-8", newline="\n").write(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "psky", "scene3d.js"), encoding="utf-8").read())
 open(os.path.join(OUT, "tokens.css"), "w", encoding="utf-8", newline="\n").write(TOKENS_CSS)
 open(os.path.join(OUT, "style.css"), "w", encoding="utf-8", newline="\n").write(SITE_CSS + focal_css() + vt_css())
 print("built", sorted(os.listdir(OUT)))

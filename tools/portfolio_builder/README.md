@@ -6,7 +6,7 @@ Rebuild from the repo root:
 
     mkdir /tmp/pf && cp -r site_extra/portfolio/assets /tmp/pf/
     python3 tools/portfolio_builder/build_site3.py /tmp/pf
-    cp /tmp/pf/*.html /tmp/pf/tokens.css /tmp/pf/style.css /tmp/pf/live.js /tmp/pf/home3d.js site_extra/portfolio/
+    cp /tmp/pf/*.html /tmp/pf/tokens.css /tmp/pf/style.css /tmp/pf/live.js /tmp/pf/scene3d.js site_extra/portfolio/
 
 Check that git diff shows only the pages you meant to change, then push to public-live. A push deploys GitHub Pages and Vercel.
 
@@ -25,6 +25,6 @@ Motion uses the duration, easing, distance and blur tokens in styles/tokens.css.
 
 primary_stats.json holds the numbers on the Primary Market Monitor page. Copy them from the workbook's Stats and Secondary tabs, then rebuild. mk_primary_banner.py redraws its banner and thumbnail.
 
-## Home page 3D
+## 3D background
 
-psky/home3d.js runs on the home page only. It draws a yield surface behind the hero with Three.js, loaded from jsdelivr after the page, and tilts the work tiles toward the pointer. The surface is a drawn Nelson Siegel shape, not market data. It takes its colours from the theme tokens, holds still when motion is off or reduced, pauses when the hero is off screen, and is skipped on Save Data. Under 640 px wide it draws fewer points in its own band under the hero text. Without WebGL or the download, the page is unchanged. Its sizes live in tokens.css under home page 3D.
+psky/scene3d.js runs on every page. It puts one fixed Three.js canvas behind the page, loaded from jsdelivr after the page, with three scenes the visitor switches from the cube button in the top bar: Cyber Mesh, Orbital Rings and Particle Wave. The choice is kept in localStorage as af-scene. Particle Wave is a drawn Nelson Siegel surface, not market data. Pointer movement turns the scene and scrolling moves the camera. Colours come from the theme tokens. It holds one still frame when motion is off or reduced, stops when the tab is hidden, releases the GPU on pagehide, draws fewer points under 640 px and is skipped on Save Data. The same file tilts work tiles on fine pointers. Reading surfaces are glass panels; their fill, blur and spacing are the glass tokens in tokens.css. New visitors get the dark theme; the switch still works.

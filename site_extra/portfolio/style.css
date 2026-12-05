@@ -91,6 +91,9 @@ p:last-child { margin-bottom: 0; }
 .mode button:hover { color: var(--theme-foreground-primary); }
 .mode button[aria-pressed="true"] { color: var(--theme-foreground-primary); background: var(--theme-button-secondary-background); }
 .mode svg { width: var(--icon-size); height: var(--icon-size); }
+.mode .scene-btn { display: flex; gap: var(--sp-6); width: auto; padding: 0 var(--sp-12); font: inherit; font-size: var(--caption); white-space: nowrap; border-left: var(--border-sm) solid var(--theme-border-primary); border-radius: 0 var(--radius-max) var(--radius-max) 0; }
+.mode .scene-btn[hidden] { display: none; }
+@media (max-width: 639px) { .mode .scene-btn { width: var(--mode-size); padding: 0; justify-content: center; } .mode .scene-name { display: none; } }
 .nav-full, .nav-wide { display: none; }
 @media (min-width: 640px) {
   .nav a { padding: var(--sp-8) var(--sp-20); }
@@ -154,25 +157,6 @@ html[data-motion="off"] .motion-btn .i-still { opacity: 1; transform: none; filt
 }
 .btn.outline:hover { background: var(--theme-button-secondary-hover); }
 .btn.small { padding: var(--sp-6) var(--sp-12); font-size: var(--caption); }
-
-/* ---------- home hero 3D: a drawn yield surface behind the name. home3d.js adds the canvas and the has-3d class.
-   Without the script, or without WebGL, the hero is exactly as before. ---------- */
-.hero.has-3d { position: relative; isolation: isolate; }
-.hero.has-3d > .wrap { position: relative; z-index: 1; }
-.hero-3d {
-  position: absolute; inset: 0; z-index: 0; display: block; width: 100%; height: 100%;
-  pointer-events: none; opacity: 0;
-  transition: opacity var(--duration-picture) var(--ease-editorial);
-  -webkit-mask-image: linear-gradient(to bottom, transparent, var(--color-slate-1000) var(--hero-3d-fade-top), var(--color-slate-1000) var(--hero-3d-fade-bottom), transparent);
-  mask-image: linear-gradient(to bottom, transparent, var(--color-slate-1000) var(--hero-3d-fade-top), var(--color-slate-1000) var(--hero-3d-fade-bottom), transparent);
-}
-.hero-3d.on { opacity: var(--hero-3d-opacity); }
-@media print { .hero-3d { display: none; } }
-/* phones: the hero grows by one band at the bottom and the surface lives there, under the text */
-@media (max-width: 639px) {
-  .hero.has-3d { padding-bottom: var(--hero-3d-band-sm); }
-  .hero-3d { top: auto; height: var(--hero-3d-band-sm); --hero-3d-fade-top: var(--hero-3d-fade-top-sm); --hero-3d-fade-bottom: var(--hero-3d-fade-bottom-sm); }
-}
 
 /* ---------- home hero: the name and two lines on the left, the portrait on the right ---------- */
 .hero { padding: var(--section-space-lg) 0; }
@@ -281,6 +265,36 @@ html[data-motion="off"] .sig .nib { display: none; }
 .next a:first-child:hover { transform: translateX(calc(var(--arrow-shift) * -1)); }
 .next a:last-child:hover { transform: translateX(var(--arrow-shift)); }
 
+/* ---------- 3D background and glass panels ----------
+   scene3d.js puts one fixed canvas behind the page. The root carries the page colour, so the canvas at z-index -1 shows
+   above it and under everything else. Reading surfaces are frosted panels with enough fill to keep text at full contrast. */
+.bg3d {
+  position: fixed; inset: 0; z-index: -1; display: block; width: 100vw; height: 100vh; height: 100lvh;
+  pointer-events: none; opacity: 0; transition: opacity var(--duration-picture) var(--ease-editorial);
+}
+.bg3d.on { opacity: 1; }
+:is(.hero, .page-head, .section) > .wrap {
+  padding: var(--glass-pad-y) var(--glass-pad-x);
+  background: color-mix(in srgb, var(--theme-background-primary) var(--glass-fill), transparent);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.2);
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.2);
+  border: var(--border-sm) solid var(--glass-border); border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-glass);
+}
+.hero { padding: var(--glass-gap) 0; }
+.page-head { padding: var(--glass-gap) 0; }
+.section { padding: 0 0 var(--glass-gap); }
+.data-block { padding-bottom: var(--glass-gap); }
+@media (max-width: 639px) {
+  :root { --glass-blur: var(--glass-blur-sm); }
+  /* panels run closer to the screen edge on phones, so the frame does not take the text's room */
+  :is(.hero, .page-head, .section) > .wrap { width: calc(100% - 2 * var(--glass-edge-sm)); }
+}
+@media print {
+  .bg3d { display: none; }
+  :is(.hero, .page-head, .section) > .wrap { background: none; backdrop-filter: none; box-shadow: none; }
+}
+
 /* ---------- four line summaries ---------- */
 .story {
   display: grid; grid-template-columns: 1fr; margin: 0;
@@ -346,15 +360,15 @@ h2 + .group { margin-top: 0; }
 .cards + .cards { margin-top: var(--gap-md); }
 .card:hover .thumb img { transform: scale(var(--scale-zoom)); }
 .card:hover .go { transform: translateY(calc(var(--distance-micro) / -2)); }
-/* home work tiles lean toward the pointer, with a soft light where it sits. home3d.js adds the tilt class on fine pointers only. */
-.home .card { position: relative; transition: transform var(--duration-medium) var(--ease-smooth-out); }
-.home .card::after {
+/* work tiles lean toward the pointer, with a soft light where it sits. scene3d.js adds the tilt class on fine pointers only. */
+.card { position: relative; transition: transform var(--duration-medium) var(--ease-smooth-out); }
+.card::after {
   content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0;
   background: radial-gradient(circle at var(--gx, var(--glare-center)) var(--gy, var(--glare-center)), color-mix(in srgb, var(--color-slate-000) var(--glare-strength), transparent), transparent var(--glare-reach));
   transition: opacity var(--duration-fast);
 }
-.home .card.tilt { transform: perspective(var(--tilt-perspective)) rotateX(var(--rx)) rotateY(var(--ry)); transition: transform var(--duration-fast) var(--ease-smooth-out); }
-.home .card.tilt::after { opacity: 1; }
+.card.tilt { transform: perspective(var(--tilt-perspective)) rotateX(var(--rx)) rotateY(var(--ry)); transition: transform var(--duration-fast) var(--ease-smooth-out); }
+.card.tilt::after { opacity: 1; }
 @media (min-width: 640px) {
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   /* a tile left alone on the last row takes the full width, with a wider picture */

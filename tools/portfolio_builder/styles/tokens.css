@@ -190,13 +190,15 @@
   --duration-signature: 2.4s;
   --duration-pen-lift: 50;
 
-  /* home page 3D: the yield surface behind the hero and the tilt on work tiles. home3d.js reads --tilt-max as degrees. */
-  --hero-3d-opacity: 1;
-  --hero-3d-fade-top: 58%;
-  --hero-3d-fade-bottom: 96%;
-  --hero-3d-band-sm: 210px;
-  --hero-3d-fade-top-sm: 22%;
-  --hero-3d-fade-bottom-sm: 88%;
+  /* 3D background: glass panels over it and the tilt on work tiles. scene3d.js reads --tilt-max as degrees. */
+  --glass-blur: 12px;
+  --glass-blur-sm: 8px;
+  --glass-pad-y: clamp(32px, 20px + 3vw, 64px);
+  --glass-pad-x: clamp(16px, 4px + 3.5vw, 56px);
+  --glass-gap: clamp(16px, 8px + 2vw, 32px);
+  --glass-edge-sm: 10px;
+  --glass-border: color-mix(in srgb, var(--theme-foreground-primary) 10%, transparent);
+  --shadow-glass: 0 8px 32px var(--color-tint-20);
   --tilt-max: 4;
   --tilt-perspective: 900px;
   --glare-strength: 14%;
@@ -243,6 +245,7 @@
   --theme-negative: var(--color-error);
   --theme-focus-ring: var(--color-focus);
   --theme-overlay: var(--color-tint-10);
+  --glass-fill: 70%;
 }
 
 @media (min-width: 768px) {
@@ -286,4 +289,5 @@ html[data-theme="dark"] {
   --theme-negative: var(--color-error-soft);
   --theme-focus-ring: var(--color-sky-interactive);
   --theme-overlay: var(--color-tint-20);
+  --glass-fill: 56%;
 }
