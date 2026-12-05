@@ -3,6 +3,7 @@
    and the front curve is today's shape in the accent colour. Nothing here is a market level.
    Every colour comes from tokens.css at run time, so the light and dark switch recolours it.
    The motion switch and reduced motion hold it on one still frame and turn the tilt off.
+   On phones the surface gets its own band under the hero text, so it never sits behind words.
    If WebGL or the module download fails, the page is exactly what it was without this file. */
 
 const root = document.documentElement;
@@ -38,8 +39,7 @@ const token = (name, el) => getComputedStyle(el || root).getPropertyValue(name).
 /* ---------- yield surface ---------- */
 (async function surface() {
   const hero = document.querySelector('.hero');
-  // phones keep the plain hero: the text fills it, and a moving layer behind it costs battery and legibility
-  if (!hero || innerWidth < 640 || navigator.connection?.saveData) return;
+  if (!hero || navigator.connection?.saveData) return;
   const probe = document.createElement('canvas');
   if (!(probe.getContext('webgl2') || probe.getContext('webgl'))) return;
 
@@ -47,8 +47,10 @@ const token = (name, el) => getComputedStyle(el || root).getPropertyValue(name).
   try { THREE = await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js'); }
   catch (e) { return; }
 
-  const COLS = 48;          // maturities, 1 month to 30 years
-  const ROWS = 30;          // curves, today at the front
+  // phones draw fewer points, and the surface sits in a band under the text instead of behind it
+  const phone = () => matchMedia('(max-width: 639px)').matches;
+  const COLS = phone() ? 32 : 48;   // maturities, 1 month to 30 years
+  const ROWS = phone() ? 18 : 30;   // curves, today at the front
   const W = 12, D = 7;      // width and depth of the surface in scene units
 
   const canvas = document.createElement('canvas');
@@ -118,7 +120,6 @@ const token = (name, el) => getComputedStyle(el || root).getPropertyValue(name).
   frontGeo.setAttribute('position', new THREE.BufferAttribute(front, 3));
   const frontMat = new THREE.LineBasicMaterial();
   group.add(new THREE.Line(frontGeo, frontMat));
-  group.position.set(-1.2, -0.9, 0);
 
   function shape(t) {
     for (let r = 0; r < ROWS; r++) curve(t - r * 0.18, pts, r * COLS * 3);
@@ -142,15 +143,17 @@ const token = (name, el) => getComputedStyle(el || root).getPropertyValue(name).
   }
 
   function size() {
-    const w = hero.clientWidth, h = hero.clientHeight;
+    const w = canvas.clientWidth, h = canvas.clientHeight;
     if (!w || !h) return;
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
     // keep the whole width of the surface in frame on narrow screens
     // looking down on the surface, which sits in the lower part of the hero under the text
-    const dist = 11;
-    camera.position.set(0, 5.5, dist);
-    camera.lookAt(0, 1.4, 0);
+    const small = phone();
+    const dist = small ? 8.5 : 11;
+    camera.position.set(0, small ? 4.4 : 5.5, dist);
+    camera.lookAt(0, small ? 0.1 : 1.4, 0);
+    group.position.set(small ? 0.4 : -1.2, small ? -0.7 : -0.9, 0);
     // the back curves fade into the page colour
     scene.fog.near = dist - 1; scene.fog.far = dist + 9;
     camera.updateProjectionMatrix();
@@ -181,7 +184,7 @@ const token = (name, el) => getComputedStyle(el || root).getPropertyValue(name).
   document.addEventListener('visibilitychange', sync);
   matchMedia('(prefers-reduced-motion: reduce)').addEventListener?.('change', sync);
   new MutationObserver(() => { paint(); sync(); }).observe(root, { attributes: true, attributeFilter: ['data-theme', 'data-motion'] });
-  new ResizeObserver(() => { size(); frame(still() ? 2.0 : (performance.now() - t0) / 1000 * 0.45); }).observe(hero);
+  new ResizeObserver(() => { size(); frame(still() ? 2.0 : (performance.now() - t0) / 1000 * 0.45); }).observe(canvas);
   canvas.addEventListener('webglcontextlost', () => { cancelAnimationFrame(raf); canvas.remove(); hero.classList.remove('has-3d'); });
 
   paint(); size(); sync();

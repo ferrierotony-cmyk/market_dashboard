@@ -168,6 +168,11 @@ html[data-motion="off"] .motion-btn .i-still { opacity: 1; transform: none; filt
 }
 .hero-3d.on { opacity: var(--hero-3d-opacity); }
 @media print { .hero-3d { display: none; } }
+/* phones: the hero grows by one band at the bottom and the surface lives there, under the text */
+@media (max-width: 639px) {
+  .hero.has-3d { padding-bottom: var(--hero-3d-band-sm); }
+  .hero-3d { top: auto; height: var(--hero-3d-band-sm); --hero-3d-fade-top: var(--hero-3d-fade-top-sm); --hero-3d-fade-bottom: var(--hero-3d-fade-bottom-sm); }
+}
 
 /* ---------- home hero: the name and two lines on the left, the portrait on the right ---------- */
 .hero { padding: var(--section-space-lg) 0; }

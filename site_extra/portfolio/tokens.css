@@ -194,6 +194,9 @@
   --hero-3d-opacity: 1;
   --hero-3d-fade-top: 58%;
   --hero-3d-fade-bottom: 96%;
+  --hero-3d-band-sm: 210px;
+  --hero-3d-fade-top-sm: 22%;
+  --hero-3d-fade-bottom-sm: 88%;
   --tilt-max: 4;
   --tilt-perspective: 900px;
   --glare-strength: 14%;
