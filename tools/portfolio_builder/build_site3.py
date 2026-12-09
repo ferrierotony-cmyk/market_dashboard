@@ -841,8 +841,8 @@ case_page("primary.html", "Primary Market Monitor", "A daily log of new bond dea
               "Not everything cleared. Everforth announced $500 million of senior notes on November 16 to refinance its 2028 bonds and withdrew the deal three days later. Its release gave market conditions as the reason. Investment grade was wide open that week and that high yield deal was not.") +
             '<p class="note">Numbers as of %(as_of)s.</p>' % PM),
            ("After pricing", "Did they hold it",
-            P("I picked ten of the larger deals and pulled where each one traded on %(mark_1)s and again on %(mark_2)s. The %(ig_followed)s investment grade bonds were %(ig_avg_move)s basis points tighter on average the second time. Over about the same days the ICE BofA investment grade index went from 98 to 99." % PM,
-              "The 10 year Treasury fell from 5.15 percent on November 13 to 4.85 on November 25. Most of the price gain on the long bonds is rates and not credit. In high yield, two of the three are above issue and one is still below it.",
+            P("I picked ten of the larger deals and pulled where each one traded on %(mark_1)s and again on %(mark_2)s. The %(ig_followed)s investment grade bonds were %(ig_avg_move)s basis points tighter on average the second time. Over the same days the ICE BofA investment grade index went from 98 to 96, so my bonds beat the index by about 2 basis points." % PM,
+              "The 10 year Treasury was 4.92 percent on November 20 and 4.93 on November 30, so over my two marks the gain is credit and not rates. The big rates rally came earlier, from 5.15 percent on November 13 to 4.92 on November 20. In high yield, two of the three are above issue and one is still below it.",
               "Ten bonds over ten days is a small sample. I read it as a first look and I will keep adding marks.")),
            ("December 1", "The first day back",
             P("December 1 was the first full day after Thanksgiving. US investment grade sold $%(dec1_usd_bn)s billion across %(dec1_usd_tranches)s tranches I logged as priced, an average of %(dec1_usd_tightening)s basis points inside first talk." % PM,
