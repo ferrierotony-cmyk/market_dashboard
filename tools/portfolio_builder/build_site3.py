@@ -908,8 +908,15 @@ BK = [("USB", "A3 / A / A", "10.8%", "0.32%", "1.87%", "13.8%", "79%", "1"),
       ("FITB", "Baa1 / BBB+ / BBB+", "10.0%", "0.73%", "1.61%", "9.6%", "76%", "5")]
 bk_table = '<div class="tablewrap"><table class="cmp"><thead><tr><th>Bank</th><th>Moody&#39;s / S&amp;P / Fitch</th><th>CET1</th><th>Problem loans to loans</th><th>Reserves to loans</th><th>ROE</th><th>Loans to deposits</th><th>My rank</th></tr></thead><tbody>' + \
     "".join("<tr>" + "".join("<td>%s</td>" % e(v) for v in row) + "</tr>" for row in BK) + "</tbody></table></div>"
+CRE = [("USB", "54%", "59%", "1.01%", "-3.8%", "-$2.35B"),
+       ("KEY", "72%", "71%", "1.25%", "-9.4%", "-$1.51B"),
+       ("TFC", "55%", "60%", "0.33%", "-6.9%", "-$1.56B"),
+       ("PNC", "55%", "65%", "1.50%", "-4.2%", "-$2.35B"),
+       ("FITB", "43%", "68%", "0.87%", "-5.2%", "-$1.65B")]
+cre_table = '<div class="tablewrap"><table class="cmp"><thead><tr><th>Bank</th><th>CRE to capital, Q3 2025</th><th>CRE to capital, Q3 2026</th><th>Problem CRE</th><th>Tangible equity, Q3 change</th><th>AOCI, Q3 change</th></tr></thead><tbody>' + \
+    "".join("<tr>" + "".join("<td>%s</td>" % e(v) for v in row) + "</tr>" for row in CRE) + "</tbody></table></div>"
 case_page("banks.html", "Regional Bank Credit Monitor", "Five super-regional banks scored on capital, asset quality, profits and funding, then ranked against where their bonds trade.",
-          "Project", "Regional Bank Credit Monitor", "Personal project. November 2026. Bloomberg, bank filings and Excel.",
+          "Project", "Regional Bank Credit Monitor", "Personal project. November 2026, updated December 2026. Bloomberg, FDIC call reports, 10-Qs and Excel.",
           "Five regional banks, scored the way a rating agency scores them, then checked against the bond market.",
           [("In short", "In short",
             story("Which super-regional bank is the best credit, and does the bond market agree?",
@@ -919,22 +926,27 @@ case_page("banks.html", "Regional Bank Credit Monitor", "Five super-regional ban
            ("The scorecard", "Third quarter 2026", bk_table +
             '<p class="note">Ratios as each bank reported them for the quarter ended September 30, 2026. Ranks are equal weighted across six measures.</p>'),
            ("What I found", "Three things the five banks share",
-            bul(["<b>Tangible equity fell at all five in the third quarter</b> while regulatory capital held. The likely reason is unrealized losses on bond portfolios when the 10 year went above 5.3 percent in October. Those losses hit tangible equity but not CET1 for banks this size.",
+            bul(["<b>Tangible equity fell at all five in the third quarter</b> while regulatory capital held. The 10-Qs confirm why. Accumulated other comprehensive income fell between $1.5 billion and $2.4 billion at each bank, because bond portfolios lost value as the 10 year went from 4.44 percent at the end of June to 5.29 percent at the end of September. Those losses hit tangible equity but not CET1 for banks this size.",
                  "<b>Reserves are thinning.</b> Four of the five wrote off more than they set aside, or released reserves. Only U.S. Bancorp is still building, and the same pattern shows up across large banks.",
                  "<b>Loans are growing faster than deposits</b> almost everywhere."]) +
             P("Each bank also has its own story. PNC grew risk weighted assets 15 percent and CET1 fell four quarters in a row. Truist released reserves under a new CEO and moved loan risk to investors through its first credit linked note. Fifth Third closed Comerica and is the only bank in the group with problem loans rising.")),
            ("The relative value call", "Where I disagree with the spreads",
             P("I ranked each bank on the numbers and compared that rank with its spread rank. KeyCorp is second on fundamentals and widest in the market, with the best capital and funding in the group. PNC is fourth on fundamentals and second tightest. The market is paying for PNC's size and franchise, which my scorecard does not score.",
               "Fifth Third looks slightly rich. It is last on the numbers, has the only negative outlook in the group, and still trades inside KeyCorp.")),
+           ("Commercial real estate", "The gap I said I would fill", cre_table +
+            '<p class="note">CRE is construction, multifamily and non-owner-occupied commercial property loans, over Tier 1 capital plus loan loss reserves. Problem CRE is noncurrent CRE loans over all CRE loans. Tangible equity is total equity less intangibles. Bank level call report figures, quarter ended September 30, 2026. AOCI change is from each holding company&#39;s 10-Q.</p>' +
+            P("Regulators look harder at a bank once CRE passes 300 percent of capital. None of the five is close. KeyCorp is the highest at 71 percent, and it also lost the most tangible equity in the quarter, 9.4 percent. That is a fair reason for the market to want more spread on KeyCorp, and it makes my cheap call weaker than the scorecard alone says.",
+              "Fifth Third jumped from 43 to 68 percent after taking on Comerica&#39;s loans. PNC has the most problem CRE in the group at 1.5 percent. Truist has the least at 0.3 percent.")),
            ("How it is built", "A workbook, by hand",
             P("An Excel workbook with a page for each bank and a scorecard that ranks them with formulas, so changing a number changes the ranks. I read the quarterly ratios, ratings and spreads on a Bloomberg terminal at UMass Lowell and typed them in. Quarterly, not annual. Twice the annual page showed a capital ratio that was a year out of date.")),
            ("What it does not show", "The limits",
-            bul(["<b>Commercial real estate.</b> CRE as a share of loans is not in yet. It is the next thing to add.",
+            bul(["<b>CRE is not in the scorecard yet.</b> It is on the page but not in the ranks.",
                  "<b>Equal weights.</b> Size, diversification and franchise are not scored.",
                  "<b>Call dates.</b> KeyCorp's bond is callable about nine months later than three of the others, which is worth a few basis points on the curve.",
-                 "<b>The AOCI read.</b> It is my explanation for the tangible equity drop and I still need to confirm it in a 10-Q."])),
+                 "<b>Bank level against holdco.</b> CRE and tangible equity come from each bank&#39;s call report. AOCI comes from the holding company 10-Q. The two do not tie exactly.",
+                 "<b>A proxy ratio.</b> The supervisory CRE ratio uses total risk based capital. I use Tier 1 plus reserves, so mine reads a little high."])),
            ("Sources", "Where the numbers come from",
-            P("Capital, asset quality and profit ratios are the banks' own reported figures for each quarter, read on a Bloomberg terminal and checkable in each bank's earnings release. Ratings are from Moody's, S&amp;P and Fitch. Bond levels stay off this site. What is here is my own ranking. Nothing here is investment advice."))],
+            P("Capital, asset quality and profit ratios are the banks' own reported figures for each quarter, read on a Bloomberg terminal and checkable in each bank's earnings release. CRE, tangible equity and problem loans are from FDIC call reports. AOCI is from each holding company&#39;s 10-Q on SEC EDGAR. Ratings are from Moody's, S&amp;P and Fitch. Bond levels stay off this site. What is here is my own ranking. Nothing here is investment advice."))],
           banner=("assets/banners/banks.jpg", "CET1 ratio at each bank, third quarter 2025 against third quarter 2026, as reported. PNC fell the most."))
 
 # ---------- roles ----------
