@@ -1087,7 +1087,7 @@ case_page("ccr.html", "Commonwealth Capital Research", "Research Analyst at Comm
             '<div class="logo-row"><img src="assets/ccr-logo.png" alt="Commonwealth Capital Research logo"><p class="note">Commonwealth Capital Research is a student run research group.</p></div>' +
             bul(["I write the rates and credit section of the newsletter, which has about 200 subscribers.",
                  "A SpaceX IPO report, co-written with a colleague from the group.",
-                 "An oil market piece that is in progress. It tracks how the Middle East risk premium faded through 2026."])),
+                 "An oil market piece that is in progress. It tracks the Middle East risk premium through 2026, as Brent went from about $62 in January to $138 in April, back to $69 by July and up to $115 by October."])),
            ("The curve", "What the rates section is about",
             '<figure class="banner"><img src="assets/banners/curve.jpg" alt="The Treasury curve at each year end since 2018 in grey and the latest curve in orange" loading="lazy"><figcaption>The Treasury curve at each year end since 2018, grey, and the latest, orange. FRED data.</figcaption></figure>' +
             P("The newsletter's rates section follows the shape of this curve and the credit spreads on top of it. The inversion that began in 2022, and the way it unwound, has been my main subject for two years."))], banner=("ccr-elward", "With Nick Elward of Natixis after the Commonwealth Capital Research fireside chat."))
