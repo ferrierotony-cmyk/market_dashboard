@@ -1,0 +1,35 @@
+[2026-12-12 10:47:34] ==== dashboard build (morning) started in /home/runner/work/market_dashboard/market_dashboard ==== 
+[2026-12-12 10:47:35] FRED: 49 series 
+[2026-12-12 10:55:25] Treasury.gov: fetched, curve through 2026-12-11 
+[2026-12-12 10:55:25] Yahoo daily: 527 symbols (parallel) 
+[2026-12-12 10:55:30] Yahoo daily: 527 fetched, 0 from cache, 0 failed 
+[2026-12-12 10:55:30] Yahoo candles: 24 detail symbols (intraday + weekly bars) 
+[2026-12-12 10:56:00]   Cboe TLT: failed 
+[2026-12-12 10:56:06]   Cboe LQD: failed 
+[2026-12-12 10:56:13]   Cboe HYG: failed 
+[2026-12-12 10:56:19]   Cboe T: failed 
+[2026-12-12 10:56:25]   Cboe VZ: failed 
+[2026-12-12 10:56:31]   Cboe DIS: failed 
+[2026-12-12 10:56:37]   Cboe AMZN: failed 
+[2026-12-12 10:56:44]   Cboe CCL: failed 
+[2026-12-12 10:56:50]   Cboe F: failed 
+[2026-12-12 10:56:56]   Cboe XOM: failed 
+[2026-12-12 10:57:02]   Cboe BAC: failed 
+[2026-12-12 10:57:09]   Cboe JPM: failed 
+[2026-12-12 10:57:15]   Cboe JNJ: failed 
+[2026-12-12 10:57:21]   Cboe PFE: failed 
+[2026-12-12 10:57:27]   Cboe BA: failed 
+[2026-12-12 10:57:33]   Cboe AAPL: failed 
+[2026-12-12 10:57:40]   Cboe MSFT: failed 
+[2026-12-12 10:57:46]   Cboe NVDA: failed 
+[2026-12-12 10:57:46] Market universe: Nasdaq screener 
+[2026-12-12 10:57:49]   5568 common stocks from Nasdaq screener 
+[2026-12-12 10:57:49] Market universe: Yahoo quotes for 5568 symbols in batches of 200 
+[2026-12-12 10:58:06]   5568 of 5568 quoted 
+[2026-12-12 10:58:18] FRED calendar: 528 release dates 
+[2026-12-12 10:58:18] FRED calendar: no release named 'Consumer Price Index' in the next 45 days. Closest FRED names: Harmonized Indices of Consumer Prices (HICP) | Surveys of Consumers 
+[2026-12-12 10:58:18] FRED calendar: no release named 'Employment Situation' in the next 45 days. Closest FRED names: Unemployment Insurance Weekly Claims Report | State and Metro Area Employment, Hours, and Earnings | State Employment and Unemployment | State Unemployment Insurance Weekly Claims Report | Texas Employment Data 
+[2026-12-12 10:58:18] FRED calendar: no release named 'Employment Cost Index' in the next 45 days. Closest FRED names: Unemployment Insurance Weekly Claims Report | State and Metro Area Employment, Hours, and Earnings | State Employment and Unemployment | State Unemployment Insurance Weekly Claims Report | Texas Employment Data 
+[2026-12-12 10:58:21] Alert rules: 21 enabled, 42 fired 
+[2026-12-12 10:58:26] Built /home/runner/work/market_dashboard/market_dashboard/output/market_dashboard.html  (window: SELECTIVE, health: 58 CAUTION, alerts: 58) 
+[2026-12-12 10:58:26] ==== finished OK ==== 
