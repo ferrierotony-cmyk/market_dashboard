@@ -1,0 +1,91 @@
+[2026-12-19 07:14:09] ==== dashboard build (morning) started in /home/runner/work/market_dashboard/market_dashboard ==== 
+[2026-12-19 07:14:10] FRED: 49 series 
+[2026-12-19 07:14:32]   FRED DGS1MO: failed 
+[2026-12-19 07:14:53]   FRED DGS3MO: failed 
+[2026-12-19 07:15:13]   FRED DGS6MO: failed 
+[2026-12-19 07:15:35]   FRED DGS1: failed 
+[2026-12-19 07:15:56]   FRED DGS2: failed 
+[2026-12-19 07:16:17]   FRED DGS3: failed 
+[2026-12-19 07:16:38]   FRED DGS5: failed 
+[2026-12-19 07:16:59]   FRED DGS7: failed 
+[2026-12-19 07:17:22]   FRED DGS10: failed 
+[2026-12-19 07:17:44]   FRED DGS20: failed 
+[2026-12-19 07:18:05]   FRED DGS30: failed 
+[2026-12-19 07:18:25]   FRED SOFR: failed 
+[2026-12-19 07:18:46]   FRED EFFR: failed 
+[2026-12-19 07:19:08]   FRED DFEDTARU: failed 
+[2026-12-19 07:19:30]   FRED DFEDTARL: failed 
+[2026-12-19 07:19:51]   FRED T10YIE: failed 
+[2026-12-19 07:20:13]   FRED T5YIE: failed 
+[2026-12-19 07:20:34]   FRED MORTGAGE30US: failed 
+[2026-12-19 07:20:55]   FRED BAMLC0A0CM: failed 
+[2026-12-19 07:21:16]   FRED BAMLC0A1CAAA: failed 
+[2026-12-19 07:21:38]   FRED BAMLC0A2CAA: failed 
+[2026-12-19 07:21:59]   FRED BAMLC0A3CA: failed 
+[2026-12-19 07:22:19]   FRED BAMLC0A4CBBB: failed 
+[2026-12-19 07:22:39]   FRED BAMLH0A0HYM2: failed 
+[2026-12-19 07:23:00]   FRED BAMLH0A1HYBB: failed 
+[2026-12-19 07:23:21]   FRED BAMLH0A2HYB: failed 
+[2026-12-19 07:23:41]   FRED BAMLH0A3HYC: failed 
+[2026-12-19 07:24:02]   FRED BAMLC1A0C13Y: failed 
+[2026-12-19 07:24:22]   FRED BAMLC2A0C35Y: failed 
+[2026-12-19 07:24:43]   FRED BAMLC3A0C57Y: failed 
+[2026-12-19 07:25:04]   FRED BAMLC4A0C710Y: failed 
+[2026-12-19 07:25:27]   FRED BAMLC7A0C1015Y: failed 
+[2026-12-19 07:25:47]   FRED BAMLC8A0C15PY: failed 
+[2026-12-19 07:26:10]   FRED BAMLC0A0CMEY: failed 
+[2026-12-19 07:26:31]   FRED BAMLH0A0HYM2EY: failed 
+[2026-12-19 07:26:54]   FRED BAMLEMCBPIOAS: failed 
+[2026-12-19 07:27:16]   FRED BAMLHE00EHYIOAS: failed 
+[2026-12-19 07:27:37]   FRED VIXCLS: failed 
+[2026-12-19 07:27:57]   FRED DCOILWTICO: failed 
+[2026-12-19 07:28:19]   FRED CPIAUCSL: failed 
+[2026-12-19 07:28:42]   FRED CPILFESL: failed 
+[2026-12-19 07:29:03]   FRED PCEPILFE: failed 
+[2026-12-19 07:29:24]   FRED UNRATE: failed 
+[2026-12-19 07:29:46]   FRED PAYEMS: failed 
+[2026-12-19 07:30:07]   FRED A191RL1Q225SBEA: failed 
+[2026-12-19 07:30:27]   FRED ICSA: failed 
+[2026-12-19 07:30:49]   FRED RSAFS: failed 
+[2026-12-19 07:31:11]   FRED NFCI: failed 
+[2026-12-19 07:31:32]   FRED WALCL: failed 
+[2026-12-19 07:31:33] Treasury.gov: fetched, curve through 2026-12-18 
+[2026-12-19 07:31:33] Yahoo daily: 527 symbols (parallel) 
+[2026-12-19 07:31:38] Yahoo daily: 527 fetched, 0 from cache, 0 failed 
+[2026-12-19 07:31:38] Yahoo candles: 24 detail symbols (intraday + weekly bars) 
+[2026-12-19 07:32:07]   Cboe TLT: failed 
+[2026-12-19 07:32:13]   Cboe LQD: failed 
+[2026-12-19 07:32:19]   Cboe HYG: failed 
+[2026-12-19 07:32:26]   Cboe T: failed 
+[2026-12-19 07:32:32]   Cboe VZ: failed 
+[2026-12-19 07:32:38]   Cboe DIS: failed 
+[2026-12-19 07:32:44]   Cboe AMZN: failed 
+[2026-12-19 07:32:51]   Cboe CCL: failed 
+[2026-12-19 07:32:57]   Cboe F: failed 
+[2026-12-19 07:33:03]   Cboe XOM: failed 
+[2026-12-19 07:33:09]   Cboe BAC: failed 
+[2026-12-19 07:33:16]   Cboe JPM: failed 
+[2026-12-19 07:33:22]   Cboe JNJ: failed 
+[2026-12-19 07:33:28]   Cboe PFE: failed 
+[2026-12-19 07:33:34]   Cboe BA: failed 
+[2026-12-19 07:33:41]   Cboe AAPL: failed 
+[2026-12-19 07:33:47]   Cboe MSFT: failed 
+[2026-12-19 07:33:53]   Cboe NVDA: failed 
+[2026-12-19 07:33:53] Market universe: Nasdaq screener 
+[2026-12-19 07:33:53]   Stream error in the HTTP/2 framing layer [api.nasdaq.com]:
+HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2) for https://api.nasdaq.com/api/screener/stocks 
+[2026-12-19 07:33:55]   Stream error in the HTTP/2 framing layer [api.nasdaq.com]:
+HTTP/2 stream 3 was not closed cleanly: INTERNAL_ERROR (err 2) for https://api.nasdaq.com/api/screener/stocks 
+[2026-12-19 07:33:59]   screener unavailable, trying the symbol directory 
+[2026-12-19 07:34:02]   5596 common stocks from Nasdaq symbol directory 
+[2026-12-19 07:34:02] Market universe: Yahoo quotes for 5596 symbols in batches of 200 
+[2026-12-19 07:34:18]   5588 of 5596 quoted 
+[2026-12-19 07:34:25] FRED calendar: 378 release dates 
+[2026-12-19 07:34:25] FRED calendar: no release named 'Consumer Price Index' in the next 45 days. No similar name found. 
+[2026-12-19 07:34:25] FRED calendar: no release named 'Employment Situation' in the next 45 days. Closest FRED names: Unemployment Insurance Weekly Claims Report | State Unemployment Insurance Weekly Claims Report | Metropolitan Area Employment and Unemployment | Unemployment in States and Local Areas (all other areas) | Kansas City Fed Model-based Natural Unemployment Rate 
+[2026-12-19 07:34:25] FRED calendar: no release named 'Advance Monthly Sales for Retail and Food Services' in the next 45 days. Closest FRED names: Advance Economic Indicators 
+[2026-12-19 07:34:25] FRED calendar: no release named 'Producer Price Index' in the next 45 days. No similar name found. 
+[2026-12-19 07:34:25] FRED calendar: no release named 'Employment Cost Index' in the next 45 days. Closest FRED names: Unemployment Insurance Weekly Claims Report | State Unemployment Insurance Weekly Claims Report | Metropolitan Area Employment and Unemployment | Unemployment in States and Local Areas (all other areas) | Kansas City Fed Model-based Natural Unemployment Rate 
+[2026-12-19 07:34:25] FRED calendar: no release named 'Surveys of Consumers' in the next 45 days. No similar name found. 
+[2026-12-19 07:34:26] BUILD FAILED: subscript out of bounds 
+[2026-12-19 07:34:26] ==== finished WITH ERRORS ==== 
