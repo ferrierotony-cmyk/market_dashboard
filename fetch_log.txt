@@ -1,0 +1,65 @@
+query "cash tender offer" "notes" -> unique hits so far 45
+query "cash tender offers" "notes" -> unique hits so far 72
+query "tender offer" "senior notes" -> unique hits so far 336
+query "tender offers" "senior notes" -> unique hits so far 347
+query "tender offer" "notes due" -> unique hits so far 428
+query "tender offers" "notes due" -> unique hits so far 434
+query "early tender" "expiration" "notes" -> unique hits so far 445
+query "early tender date" -> unique hits so far 445
+query "early tender deadline" -> unique hits so far 447
+query "early tender premium" -> unique hits so far 447
+query "early tender payment" -> unique hits so far 447
+HTTP 500 https://efts.sec.gov/LATEST/search-index?q=%22early%20participation%20payment%22&forms=8-K,6-K&dateRange=custom&startdt=
+query "early participation payment" -> unique hits so far 447
+query "early participation date" -> unique hits so far 455
+query "announces" "exchange offer" "notes" -> unique hits so far 508
+query "announces" "exchange offers" "notes" -> unique hits so far 510
+query "offer to exchange" "notes" -> unique hits so far 554
+query "offers to exchange" "notes" -> unique hits so far 570
+query "exchange offer" "consent solicitation" -> unique hits so far 636
+query "exchange offers" "consent solicitations" -> unique hits so far 638
+query "announces" "tender offer" "any and all" -> unique hits so far 686
+query "any and all" "tender offer" -> unique hits so far 1078
+query "any and all" "tender offers" -> unique hits so far 1122
+query "announces" "tender offers" "notes" -> unique hits so far 1125
+query "announces" "tender offer" "notes" -> unique hits so far 1127
+query "announces" "offer to purchase" "notes" -> unique hits so far 1174
+query "offer to purchase for cash" -> unique hits so far 1181
+query "offers to purchase for cash" -> unique hits so far 1181
+query "tender offer consideration" -> unique hits so far 1181
+query "total consideration" "tender offer" -> unique hits so far 1209
+query "total consideration" "tender offers" -> unique hits so far 1210
+query "tender cap" -> unique hits so far 1210
+query "maximum tender amount" -> unique hits so far 1213
+query "aggregate maximum tender" -> unique hits so far 1213
+query "maximum aggregate purchase price" -> unique hits so far 1221
+query "results of" "tender offer" -> unique hits so far 1419
+query "results of" "tender offers" -> unique hits so far 1434
+query "expiration" "tender offer" "notes" -> unique hits so far 1480
+query "expiration" "tender offers" "notes" -> unique hits so far 1480
+query "final results" "tender" -> unique hits so far 1509
+query "extends" "tender offer" -> unique hits so far 1540
+query "extends" "tender offers" -> unique hits so far 1541
+query "extends" "exchange offer" -> unique hits so far 1591
+query "commencement of" "tender offer" -> unique hits so far 1664
+query "commencement of" "tender offers" -> unique hits so far 1666
+query "commenced" "tender offer" "notes" -> unique hits so far 1672
+query "debentures" "tender offer" -> unique hits so far 1679
+query "acceptance priority level" -> unique hits so far 1679
+query "waterfall" "tender" -> unique hits so far 1745
+query "dealer manager" "tender offer" -> unique hits so far 1745
+query "dealer managers" "tender offers" -> unique hits so far 1745
+query "dealer manager" "exchange offer" -> unique hits so far 1747
+query "information agent" "tender" -> unique hits so far 1778
+query "consent solicitation" "consent payment" "notes" -> unique hits so far 1781
+query "consent solicitation statement" -> unique hits so far 1816
+total unique documents 1816
+press release style documents 613 of 1816
+fetched 1 of 613
+fetched 101 of 613
+fetched 201 of 613
+fetched 301 of 613
+fetched 401 of 613
+fetched 501 of 613
+fetched 601 of 613
+cached 613 documents

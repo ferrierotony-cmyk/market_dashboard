@@ -1,0 +1,10 @@
+cached documents 731, unique releases 666
+kinds {'final_results': 42, 'other': 357, 'launch': 37, 'financing_linked': 7, 'filing_body': 154, 'pricing_terms': 10, 'registered_exchange': 3, 'amendment': 5, 'early_results': 8, 'extension': 6, 'redemption': 4, 'equity_offer': 14, 'consent_only': 14, 'unverified_offer': 5}
+offer lifecycle events 108, grouped into 57 offers, 37 with a launch release seen
+financing linked to a tender 7
+launch n=37 securities 32/37 cusips 31/37 early_date 8/37 expiration 29/37 cap 14/37 tendered_total 0/37 table_only 0/37
+early_results n=8 securities 7/8 cusips 4/8 early_date 7/8 expiration 7/8 cap 2/8 tendered_total 1/8 table_only 2/8
+final_results n=42 securities 36/42 cusips 30/42 early_date 6/42 expiration 38/42 cap 14/42 tendered_total 7/42 table_only 20/42
+extension n=6 securities 5/6 cusips 4/6 early_date 1/6 expiration 5/6 cap 0/6 tendered_total 0/6 table_only 3/6
+pricing_terms n=10 securities 10/10 cusips 10/10 early_date 1/10 expiration 9/10 cap 8/10 tendered_total 0/10 table_only 1/10
+amendment n=5 securities 4/5 cusips 2/5 early_date 1/5 expiration 5/5 cap 3/5 tendered_total 0/5 table_only 1/5
