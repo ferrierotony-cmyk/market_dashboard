@@ -831,7 +831,7 @@ case_page("lab.html", "Fed Liquidity Lab", "A weekly tracker of the Fed's balanc
 # The numbers come from primary_stats.json. Update that file from the workbook's Stats and Secondary tabs, then rebuild.
 PM = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "primary_stats.json"), encoding="utf-8"))
 case_page("primary.html", "Primary Market Monitor", "A daily log of new bond deals from first price talk to pricing, with how they traded after.",
-          "Project", "Primary Market Monitor", "Personal project. November 2026. Bloomberg, Excel and FRED.",
+          "Project", "Primary Market Monitor", "Personal project. November 2026, updated December 2026. Bloomberg, Excel and FRED.",
           "A log of every new bond deal I can see, from first talk to where it priced.",
           [("In short", "In short",
             story("How far do deals tighten from first talk to pricing, and do they hold it once they trade?",
@@ -853,6 +853,10 @@ case_page("primary.html", "Primary Market Monitor", "A daily log of new bond dea
             P("I picked ten of the larger deals and pulled where each one traded on %(mark_1)s and again on %(mark_2)s. The %(ig_followed)s investment grade bonds were %(ig_avg_move)s basis points tighter on average the second time. Over the same days the ICE BofA investment grade index went from 98 to 96, so my bonds beat the index by about 2 basis points." % PM,
               "The 10 year Treasury was 4.92 percent on November 20 and 4.93 on November 30, so over my two marks the gain is credit and not rates. The big rates rally came earlier, from 5.15 percent on November 13 to 4.92 on November 20. In high yield, two of the three are above issue and one is still below it.",
               "Ten bonds over ten days is a small sample. I read it as a first look and I will keep adding marks.")),
+           ("December 23", "A month later, banks went the other way",
+            P("I marked the seven investment grade bonds again on December 23. The three bank bonds, two from Citi and one from Societe Generale, were 5.6 basis points wider on average than on November 30. The other four were 7.3 tighter on average. All seven together were about 2 tighter, so the average hides the split.",
+              "Schneider Electric and Boston Scientific did the best. Akzo Nobel was the one company outside banking that did not tighten, and it was about flat. The broad investment grade index was close to flat too, so this looks like a bank story. The <a href=\"banks.html\">regional banks I follow</a> widened by more than twice as much as these three.",
+              "New bonds often tighten after they price, so some of the good side is just age. Seven bonds is still a small sample.")),
            ("December 1", "The first day back",
             P("December 1 was the first full day after Thanksgiving. US investment grade sold $%(dec1_usd_bn)s billion across %(dec1_usd_tranches)s tranches I logged as priced, an average of %(dec1_usd_tightening)s basis points inside first talk." % PM,
               "C.H. Robinson sold $3 billion in four parts to pay for RXO and came 15 basis points inside talk on every one. The other seven tranches that day came %(dec1_ex_chrw)s inside on average. Its prospectus has the bonds redeemed at 101 if the RXO deal does not close. A bigger deal, acquisition debt and a negative outlook from S&amp;P meant buyers asked to be paid more." % PM,
