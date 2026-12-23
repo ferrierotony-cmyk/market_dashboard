@@ -113,8 +113,8 @@ AMT = r"\$\s?([\d,]+(?:\.\d+)?)\s*(million|billion)?"
 CAP_MAIN = r"(?:Aggregate Maximum Tender Cap|Aggregate Maximum Tender Amount|Maximum Aggregate (?:Consideration|Purchase Price|Principal Amount)|Aggregate Offer Cap|Aggregate Cap|Consideration Cap Amount|Consideration Cap|Maximum Tender Cap|Maximum Tender Amount|Maximum Amount|Tender Cap|Offer Cap|Waterfall Cap|Total Cap|Maximum Purchase Price|Aggregate Maximum Purchase Price|Maximum Cap)"
 CAP_SERIES = r"(?:Series Cap)"
 CAP_TERMS = CAP_MAIN
-TERM_EXP = r"(?!Early)(?:[\w\- ]{0,40}?)Expiration (?:Date|Time|Deadline)"
-TERM_EARLY = r"(?:[\w\- ]{0,40}?)Early (?:Tender|Participation|Consent|Exchange)? ?(?:Deadline|Date|Time|Expiration)"
+TERM_EXP = r"(?![\w\- ]{0,40}?Early\b)(?:[\w\- ]{0,40}?)Expiration (?:Date|Time|Deadline)"
+TERM_EARLY = r"(?:[\w\- ]{0,40}?)Early (?:Tender|Participation|Consent|Exchange)? ?(?:Deadline|Date|Time|Expiration)(?: (?:Date|Time|Deadline))?"
 
 
 def to_iso(d):
