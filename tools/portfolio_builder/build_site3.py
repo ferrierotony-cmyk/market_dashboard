@@ -459,7 +459,7 @@ case_page("dcf.html", "Skydance DCF model", "A pro forma discounted cash flow mo
                  "<b>The discount rate.</b> Market weights give 9.2 percent. If management reaches its 3.0 times leverage target by 2029, the equity weight rises and so does the WACC, which lowers the value even as the business gets safer.",
                  "<b>Content cash spend.</b> It sits inside the working capital line at about 1 percent of revenue and I could not source it. The fourth quarter will be the first combined report, and the first check on it."])),
            ("Since the model", "What has moved since October 23",
-            bul(["<b>The price.</b> $7.77 on October 23, $8.70 on November 9 and $6.50 on November 24. The model still sits on both sides of it.",
+            bul(["<b>The price.</b> $7.77 on October 23, $8.70 on November 9, $6.50 on November 24 and about $8.40 on December 23. The rally followed the insider buying below and film news, not a change in my numbers. The model still sits on both sides of it, but most of the upside to the $9.58 case is gone.",
                  "<b>The third quarter.</b> Paramount alone, with $7.03 billion of revenue. Management expects $3.9 billion of adjusted EBITDA for it in 2026. I had $3.85 billion.",
                  "<b>Synergies.</b> Management now says 30 percent of at least $6 billion in year one and 70 percent through year two. I have $1.75 billion in 2027 and $3.75 billion in 2028, a little below that.",
                  "<b>Cost to get there.</b> About $4 billion, per management. I spend $7.1 billion, so my base case is the harsher one.",
