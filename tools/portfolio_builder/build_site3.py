@@ -204,7 +204,7 @@ def nxt(f):
 
 
 # Sections that open on a click. A reader gets the finding first and the working when they ask for it.
-FOLD = {"Method", "Against the market", "What I got wrong first", "What comes next", "Sources", "Why this company", "How it is built", "What would change the answer", "Since the model",
+FOLD = {"Since the scorecard", "Method", "Against the market", "What I got wrong first", "What comes next", "Sources", "Why this company", "How it is built", "What would change the answer", "Since the model",
         "Why I built this", "What I would watch", "What is the same and what is not", "Since the models", "How often it is right", "What the score said when nothing priced", "What it does not show",
         "What to know", "The tenor screens", "The end of day tally", "Volume against the Street", "Backfilling the database", "What I did on my own time", "One pull in detail", "How I run the team",
         "What past winners did", "What I am learning", "The competition", "My four slides", "Where I disagreed with management", "What I would do differently", "Process",
@@ -461,6 +461,8 @@ case_page("dcf.html", "Skydance DCF model", "A pro forma discounted cash flow mo
                  "<b>Interest.</b> The company expects about $6 billion a year. I built it tranche by tranche from the 8-Ks and got $5.75 billion, so coverage is between 2.0 and 2.1 times. A point on the floating debt is $145 million.",
                  "<b>The covenant.</b> The term loans A and the revolver cap leverage at 5.5 times. I measure 6.6. Debtwire says their EBITDA adds back synergies with no cap. Add all $6 billion and I get 4.4. The notes have no such test.",
                  "<b>Equity.</b> Elon Musk put in about $1 billion on October 22, per Semafor and CNBC. Reaching 3.0 times at today's EBITDA means cutting about $44 billion of net debt.",
+                 "<b>Paying down debt.</b> An 8-K says it paid off and closed a $4.0 billion receivables facility on November 20. It is also redeeming $584 million of 2.90 percent notes and two smaller 2027 issues at par in late December. Paying with cash cuts gross debt and leaves net debt where it was, and net is what the 3.0 times target uses.",
+                 "<b>Insider buying.</b> Director Gerald Cardinale bought about $25.5 million of stock from December 7 to 10, at $6.38 to $6.96, per press reports.",
                  "<b>What is missing.</b> Public counts of the debt run from $80 billion to $89 billion. The fourth quarter balance sheet should settle it."])),
            ("Download", "The model and its sources",
             '<p class="links"><a href="assets/Skydance_DCF_Model.xlsx">Download the Excel model</a></p>' +
@@ -639,7 +641,8 @@ company_dcf_page("dcf-dis.html", "Disney", "Disney DCF model", "Built October 24
     since=["<b>The base year.</b> Revenue was $102.3 billion and segment operating income $19.7 billion. I had estimated $101 billion and $19.7 billion. A 53rd week added about $1.6 billion and $490 million.",
            "<b>What the fixes did.</b> Corporate costs and the amortization took EBITDA down. Counting stock compensation once brought it back up, and net debt came in $3 billion lower. The perpetuity value went from $79.11 to $77.72.",
            "<b>Guidance.</b> For fiscal 2027, segment operating income up about 8 percent and free cash flow of about $11 billion after interest. My base case has $10.0 billion before interest, so it is the harsher one.",
-           "<b>The price.</b> $110.16 in October, $122.51 on November 24."])
+           "<b>The price.</b> $110.16 in October, $122.51 on November 24.",
+           "<b>Cash to shareholders.</b> Disney raised its dividend 33 percent to $2.00 a year and plans about $9 billion of buybacks in fiscal 2027. Together that is about $12.4 billion, more than the $11 billion of free cash flow it guides to. As a creditor I would watch that."])
 
 company_dcf_page("dcf-cmcsa.html", "Comcast", "Comcast DCF model", "Built October 24, updated November 25, 2026. Excel, 312 formulas, 14 sources. Prices as of November 24.",
     "The one company the model cannot reconcile with its price.",
@@ -714,6 +717,7 @@ company_dcf_page("dcf-foxa.html", "Fox", "Fox and Roku DCF model", "Built Octobe
     since=["<b>The notes.</b> $8.4 billion in seven parts on November 10, from 85 bp over Treasuries at 3 years to 200 bp at 40. The 10 year came at 145 bp and yielded 6.435 percent.",
            "<b>The first quarter.</b> Revenue rose 22 percent to $4.6 billion. Free cash flow was $503 million, against negative $234 million a year earlier. The 10-Q credits the World Cup, so one quarter does not settle the weak fiscal 2026.",
            "<b>Ratings.</b> Baa2 and BBB, both stable, per the 10-K. I have not found a new action since the deal closed.",
+           "<b>The lawsuit.</b> Newsmax filed on November 18. Fox and Roku opposed the injunction on December 1. I found no ruling as of December 22.",
            "<b>The advisers.</b> In the proxy, Roku's adviser put 8 to 11 times on the two together, before stock compensation. My 8 times is after it. Fox's adviser used 5.5 to 7.5 on Fox alone and 15 to 20 on Roku."])
 
 # ---------- tender ----------
@@ -939,7 +943,12 @@ case_page("banks.html", "Regional Bank Credit Monitor", "Five super-regional ban
             P("Each bank also has its own story. PNC grew risk weighted assets 15 percent, partly from buying FirstBank in January, and CET1 fell four quarters in a row. Truist released reserves under a new CEO and moved loan risk to investors through its first credit linked note. Fifth Third closed Comerica and is the only bank in the group with problem loans rising.")),
            ("The relative value call", "Where I disagree with the spreads",
             P("I ranked each bank on the numbers and compared that rank with its spread rank. KeyCorp is second on fundamentals and widest in the market, with the best capital and funding in the group. PNC is fourth on fundamentals and second tightest. The market is paying for PNC's size and franchise, which my scorecard does not score.",
-              "Fifth Third looks slightly rich. It is last on the numbers, has the only negative outlook in the group, and still trades inside KeyCorp.")),
+              "Fifth Third looks slightly rich. It is last on the numbers and still trades inside KeyCorp. It also had the only negative outlook in the group until December 17, when Moody's moved it to stable.")),
+           ("Since the scorecard", "What the agencies have done in December",
+            bul(["<b>Fifth Third.</b> Moody's affirmed Baa1 on December 17 and moved the outlook to stable from negative. That takes away one of my reasons for calling it rich. The numbers still rank it last.",
+                 "<b>KeyCorp.</b> S&amp;P affirmed BBB on December 11 and kept the outlook positive. The upgrade I named as the trigger has not happened yet.",
+                 "<b>What has not changed.</b> The ranks are on third quarter numbers. Fourth quarter results in January are the next real update."]) +
+            '<p class="note">Rating actions as reported by Cbonds, checked December 22, 2026.</p>'),
            ("Commercial real estate", "The gap I said I would fill", cre_table +
             '<p class="note">CRE is construction, multifamily and non-owner-occupied commercial property loans, over Tier 1 capital plus loan loss reserves. Problem CRE is noncurrent CRE loans over all CRE loans. Tangible equity is total equity less intangibles. Bank level call report figures, quarter ended September 30, 2026. AOCI change is from each holding company&#39;s 10-Q.</p>' +
             P("Regulators look harder at a bank once CRE passes 300 percent of capital. None of the five is close. KeyCorp is the highest at 71 percent, and it also lost the most tangible equity in the quarter, 9.4 percent. That is a fair reason for the market to want more spread on KeyCorp, and it makes my cheap call weaker than the scorecard alone says.",
@@ -991,7 +1000,7 @@ tc_stats = [
     ("$1M", "Virtual capital. Long only, no ETFs, no leverage."),
     ("WLS", "The benchmark. Losing less than the index can win."),
     ("20%", "Position limit. Ours is lower."),
-    ("2,600+", "Teams in the fall 2025 edition."),
+    ("3,292", "Teams in the fall 2026 edition."),
     ("5 weeks", "October 12 to November 13."),
     ("4 lanes", "Book, pitches, trade log, earnings calendar."),
 ]
@@ -1018,7 +1027,7 @@ case_page("bloomberg.html", "Bloomberg at UMass Lowell", "Bloomberg Terminal Ass
            ("What I am learning", "Equities are not my home market",
             P("My background is in bonds. A long only equity book scored against an index is a different game. Two weeks of it taught me more about sizing, and about passing on a trade, than anything I had read. The rule that kept us out of tech during CPI week is now my risk management example.")),
            ("Sources", "Where the competition facts come from",
-            '<p class="note">Bloomberg press release on the fall 2025 edition, January 2026. Bloomberg for Education challenge page. TUM School of Management challenge page for the 2026 format. Our rules, trades and passes are from my own trade log.</p>')], banner=("assets/banners/d-bloomberg.jpg", "Ten classes and the Trading Challenge book. Drawn from the numbers on this page."))
+            '<p class="note">Bloomberg press release on the fall 2025 edition, January 2026. Bloomberg for Education challenge page. TUM School of Management challenge page for the 2026 format. The 2026 team count is from university announcements in December 2026. Our rules, trades and passes are from my own trade log.</p>')], banner=("assets/banners/d-bloomberg.jpg", "Ten classes and the Trading Challenge book. Drawn from the numbers on this page."))
 wacc = [
     ("4.2%", "Risk free rate on the valuation date."),
     ("1.16", "Beta from four clean peers, relevered."),
