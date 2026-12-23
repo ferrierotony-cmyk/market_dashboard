@@ -183,7 +183,7 @@ CASES = [
     ("bloomberg.html", "Role", "Bloomberg at UMass Lowell", "Terminal Assistant, and captain of the UML trading team.", ("$1M", "virtual book, long only")),
     ("valuation.html", "Competition", "2026 Valuation Challenge", "Discount rate, DCF and LBO for an ESOP sale.", ("16.8%", "cost of capital I built")),
     ("finance-society.html", "Leadership", "UML Finance Society", "President of a 500 member club.", None),
-    ("sales-team.html", "Leadership", "Intercollegiate Sales Team", "Captain. Fourth of 100 at a national competition.", None),
+    ("sales-team.html", "Leadership", "Intercollegiate Sales Team", "Co-captain. Fourth of 100 at a national competition.", None),
     ("consulting.html", "Role", "Mill City Consulting", "Due diligence for an 80 year old duckpin alley.", None),
     ("education.html", "Education", "UMass Lowell", "Finance and marketing, May 2027.", None),
     ("skills.html", "Skills", "Tools and certifications", "Bloomberg, R, Stata and Excel.", None),
@@ -288,7 +288,7 @@ timeline = [
     ("Apr 2026 to now", "President, UML Finance Society", "Membership up 200+ to over 500.", "finance-society.html"),
     ("Feb to Apr 2026", "Bloomberg Global Trading Challenge, spring round", "Analyst on the UML team.", "bloomberg.html"),
     ("Dec 2025 to Sep 2026", "Debt Capital Markets Analyst Intern, Finsight", "New issues and 25+ liability management deals, in high yield and investment grade.", "finsight.html"),
-    ("Nov 2025 to now", "Captain, UML Intercollegiate Sales Team", "Fourth of 100 at the Love's Travel Stops national competition.", "sales-team.html"),
+    ("Nov 2025 to now", "Co-Captain, UML Intercollegiate Sales Team", "Fourth of 100 at the Love's Travel Stops national competition.", "sales-team.html"),
     ("Feb 2024 to now", "Research Analyst, Commonwealth Capital Research", "Rates and credit newsletter for 200 subscribers.", "ccr.html"),
 ]
 tl = '<ol class="tl">' + "".join('<li><span class="when">%s</span><b><a href="%s">%s</a></b><p>%s</p></li>' % (e(w), f, e(t), e(d)) for w, t, d, f in timeline) + "</ol>"
@@ -308,7 +308,7 @@ SIGNATURE = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "psky"
 ABOUT = P(
     "I'm studying finance and marketing at UMass Lowell, with a minor in quantitative economics. I originally came to college focused on marketing because I've always been passionate about sports. But by the end of my sophomore year, I wanted to challenge myself with something more quantitative, so I added finance. The more I learned, the more it clicked.",
     "That interest eventually led me to <a href=\"finsight.html\">Finsight</a>, a platform that tracks new bond deals. I worked with more than 30 syndicate desks, following order books across 15 to 20 deals a day. One example was Alphabet's $25 billion bond offering across ten tranches. A big part of the job was building relationships with bankers and getting information from people who weren't obligated to help me. I had to earn their trust and show them I could add value.",
-    "Since then, I've continued building on that experience. I train students on the <a href=\"bloomberg.html\">Bloomberg Terminal</a>, research <a href=\"research.html\">green bond pricing</a>, and build my own <a href=\"projects.html\">market tools</a>. Outside the classroom, I'm president of the <a href=\"finance-society.html\">Finance Society</a> and captain of the <a href=\"sales-team.html\">sales team</a>.",
+    "Since then, I've continued building on that experience. I train students on the <a href=\"bloomberg.html\">Bloomberg Terminal</a>, research <a href=\"research.html\">green bond pricing</a>, and build my own <a href=\"projects.html\">market tools</a>. Outside the classroom, I'm president of the <a href=\"finance-society.html\">Finance Society</a> and co-captain of the <a href=\"sales-team.html\">sales team</a>.",
     "I'm looking to build a career in fixed income, particularly in credit research, syndicate, or debt capital markets. I enjoy understanding what's happening in the market, following the details behind a deal, and seeing how the different pieces come together. I want to keep learning, contribute to a team, and become someone people can count on to know the details and get the numbers right the first time.")
 index_main = f"""<section class="hero" id="top"><div class="wrap">
   <div class="hero-text">
@@ -1066,7 +1066,7 @@ case_page("finance-society.html", "UML Finance Society", "President of the UML F
            ("This fall", "What we ran this fall",
             bul(["<b>September 21.</b> From Gold to Tokens, with Professor Ravi Jain.", "<b>September 22.</b> Boston Fintech Week at the Boston Fed.", "<b>September 25.</b> The Fintech That Thinks career summit.", "<b>October 1.</b> Corporate financial acumen with Kim Kinsley of Pratt &amp; Whitney.", "<b>October 28.</b> Link Up, a LinkedIn workshop with the Real Estate Club.", "<b>November 19.</b> The Future of Trading on Wall Street, a fireside chat."])),
            ("What I am building for after me", "An analyst group the next board runs",
-            P("The group produces a weekly market newsletter and a case every three weeks. It is run by the two youngest e-board members and has four new analysts, and the top case team is recognized on LinkedIn. It gives members who want an e-board seat a way to earn one. It also means the club does not depend on whoever is president.")),
+            P("The group puts out a weekly market newsletter. It has four analysts, and one of them is now head analyst. It gives members who want an e-board seat a way to earn one. It also means the club does not depend on whoever is president.")),
            ("Photos", "This fall so far",
             photos([
                 ("fintech-rooftop", "On the roof of the Boston Fed, Boston Fintech Week, September 22.", ""),
@@ -1078,9 +1078,9 @@ case_page("finance-society.html", "UML Finance Society", "President of the UML F
             ])),
            ("Partnerships", "Getting members in rooms they could not get into alone",
             P("I am working to get UMass Lowell into the Mass Fintech Hub so the Boston Fintech Week tickets come every year. I volunteered at CFA Society Boston's financial literacy meetup in November and am working to make UMass Lowell a partner school, so members can get into their events. And I am setting up firm visits. The first is Loomis Sayles in Boston on February 23, 2027, for about 25 students."))], banner=("fs-fireside", "After our fireside chat, The Future of Trading on Wall Street, November 19, 2026."))
-case_page("sales-team.html", "UML Intercollegiate Sales Team", "Captain of the UML Intercollegiate Sales Team since November 2025.",
-          "Leadership", "Intercollegiate Sales Team", "Captain. November 2025 to now.",
-          "I placed fourth of 100 at a national competition. I captain the team and lead preparation on pitching and handling objections.",
+case_page("sales-team.html", "UML Intercollegiate Sales Team", "Co-captain of the UML Intercollegiate Sales Team since November 2025.",
+          "Leadership", "Intercollegiate Sales Team", "Co-captain. November 2025 to now.",
+          "I placed fourth of 100 at a national competition. I co-captain the team and lead preparation on pitching and handling objections.",
           [("Results", "Where the team placed",
             bul(["Love's Travel Stops national sales competition, Oklahoma City. I placed fourth of 100.",
                  "March 26, 2026. Fourth in Speed Sell at the Challenger Sales Institute invitational, with two UMass Lowell placings that day."])),
@@ -1151,7 +1151,7 @@ case_page("experience.html", "Experience", "Roles, projects and competitions in 
           [("Timeline", "Roles, projects and competitions", tl)], banner=("nyse-stage", "On stage at the NYSE after the ICE Fixed Income Forum, October 21, 2026."))
 lead = card_group(("Leadership",))
 case_page("leadership.html", "Leadership", "Finance Society and Sales Team leadership.", "Leadership", "Leadership", "Two teams at UMass Lowell.",
-          "I lead the Finance Society and captain the sales team.",
+          "I lead the Finance Society and co-captain the sales team.",
           [("Roles", "Finance Society and Sales Team", lead),
            ("Photos", "With the teams", photos([("fintech-rooftop-2", "Boston Fintech Week, on the roof of the Boston Fed.", ""), ("resume-recharge-2", "Resume Recharge, with the Finance Society and campus partners.", ""), ("club-fair", "The involvement fair table in the Honors College.", ""), ("fs-social", "Members at a Finance Society event.", ""), ("fs-lunch", "At a Finance Society event with a member.", "")]))], banner=("fs-group", "The Finance Society at an event by the water."))
 
