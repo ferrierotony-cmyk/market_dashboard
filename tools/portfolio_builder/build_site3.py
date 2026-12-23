@@ -178,6 +178,7 @@ CASES = [
     ("lab.html", "Project", "Fed Liquidity Lab", "Does Fed liquidity tell you when to own less? I tested it.", ("6.0%", "a year, against 8.1% for buy and hold")),
     ("creditkit.html", "Project", "Credit Research Toolkit", "Spreads an issuer from SEC filings and flags what changed.", ("$159.6bn", "AT&T debt, matched to its release")),
     ("banks.html", "Project", "Regional Bank Credit Monitor", "Five super-regional banks scored the way a rating agency would.", ("5 of 5", "lost tangible equity in Q3 2026")),
+    ("ground.html", "Project", "Ground Lease Underwriting", "Two drive-thru pads on a vacant lot. I built the model.", ("14.9%", "levered return, base case")),
     ("finsight.html", "Role", "Finsight", "Order books on 15 to 20 new deals a day.", ("25+", "liability management headlines")),
     ("ccr.html", "Role", "Commonwealth Capital Research", "Rates and credit newsletter for 200 subscribers.", None),
     ("bloomberg.html", "Role", "Bloomberg at UMass Lowell", "Terminal Assistant, and captain of the UML trading team.", ("$1M", "virtual book, long only")),
@@ -235,6 +236,7 @@ def case_page(fname, title, desc, kind, h1, meta, lede, sections, banner=None):
 
 # ---------- index ----------
 THUMBS = {
+    "ground.html": "assets/thumbs/ground.jpg",
     "research.html": "assets/thumbs/research.jpg", "tender.html": "assets/thumbs/tender.jpg", "dashboard.html": "assets/thumbs/dashboard.jpg", "lab.html": "assets/thumbs/lab.jpg", "creditkit.html": "assets/thumbs/creditkit.jpg", "banks.html": "assets/thumbs/banks.jpg", "primary.html": "assets/thumbs/primary.jpg",
     "media.html": "assets/thumbs/media.jpg", 
     "valuation.html": "assets/thumbs/valuation.jpg",
@@ -274,6 +276,8 @@ def pick(*files, big=False):
 WORK = pick("finsight.html", big=True) + pick("media.html", "banks.html", "research.html", "tender.html", "dashboard.html", "creditkit.html", "valuation.html")
 
 timeline = [
+    ("Nov to Dec 2026", "Ground Lease Underwriting", "A 17 tab model for a two pad drive-thru site, for a team pitch to a panel in my real estate finance class.", "ground.html"),
+    ("Fall 2026 to now", "Member, Boston Securities Traders Association", "A professional group for people who trade securities in Boston.", "education.html"),
     ("Nov 2026", "Regional Bank Credit Monitor", "Five super-regional banks on capital, asset quality, profits and funding, then ranked against their bond spreads.", "banks.html"),
     ("Nov 2026 to now", "Primary Market Monitor", "A log of new bond deals from first talk to pricing, and how they traded after.", "primary.html"),
     ("Nov 2026", "Credit Research Toolkit", "Spreads an issuer from SEC filings and checks a watchlist.", "creditkit.html"),
@@ -289,6 +293,7 @@ timeline = [
     ("Feb to Apr 2026", "Bloomberg Global Trading Challenge, spring round", "Analyst on the UML team.", "bloomberg.html"),
     ("Dec 2025 to Sep 2026", "Debt Capital Markets Analyst Intern, Finsight", "New issues and 25+ liability management deals, in high yield and investment grade.", "finsight.html"),
     ("Nov 2025 to now", "Co-Captain, UML Intercollegiate Sales Team", "Fourth of 100 at the Love's Travel Stops national competition.", "sales-team.html"),
+    ("Sep 2025 to Feb 2026", "Finance and Accounting Intern, Coalition for a Better Acre", "Over 100 payables a month, bank reconciliations and expense reports for a Lowell housing nonprofit.", "experience.html"),
     ("Feb 2024 to now", "Research Analyst, Commonwealth Capital Research", "Rates and credit newsletter for 200 subscribers.", "ccr.html"),
 ]
 tl = '<ol class="tl">' + "".join('<li><span class="when">%s</span><b><a href="%s">%s</a></b><p>%s</p></li>' % (e(w), f, e(t), e(d)) for w, t, d, f in timeline) + "</ol>"
@@ -870,6 +875,42 @@ case_page("primary.html", "Primary Market Monitor", "A daily log of new bond dea
             P("The deal log is typed from a Bloomberg terminal at UMass Lowell. The deal rows and the bond levels stay off this site. What is here is my own counts and averages. Index spreads are ICE BofA series from FRED. The Schneider Electric, Boston Scientific and Everforth details are from their own press releases. Nothing here is investment advice and nothing comes from an employer."))],
           banner=("assets/banners/primary.jpg", "US investment grade priced each day in the week of November 16, and the average move from first talk to pricing. My own tally from the log."))
 
+# ---------- ground lease ----------
+# Numbers from the underwriting model, base case. mk_ground_banner.py redraws the pictures. No seller, teammate or tenant names and no file on this page.
+case_page("ground.html", "Ground Lease Underwriting", "An underwriting model for two drive-thru ground leases on a vacant commercial lot, with debt, returns, scenarios and a single tenant stress test.",
+          "Project", "Ground Lease Underwriting", "Team project for my real estate finance class. November to December 2026. Excel.",
+          "Six of us pitched a real vacant lot north of Lowell to a panel. I owned the financial model.",
+          [("In short", "In short",
+            story("Does it pay to buy a vacant commercial lot, prepare two pads and lease the ground to drive-thru tenants?",
+                  "A 17 tab Excel model with a budget, two leases, a loan, a 10 year hold and three scenarios. Rents and cap rates come from comps.",
+                  "14.9 percent a year to equity in the base case and 3.3 times the money. The bear case loses money at minus 5.5 percent.",
+                  "The return comes from the gap between an 8.7 percent yield on cost and a 5.5 percent market cap rate. Lose a tenant and the rent does not cover the loan.")),
+           ("The deal", "What goes in and what comes out",
+            '<div class="stats">' + "".join('<div class="stat"><div class="n">%s</div><p>%s</p></div>' % (n, e(t)) for n, t in [
+                ('$3.03m', "All in cost. Land is $1.6 million of it."),
+                ('$1.60m', "Loan at 7.75 percent, 55 percent of cost, 25 year amortization."),
+                ('$264,920', "Net income in year 3, the first full year of rent."),
+                ('1.81x', "Income over loan payments in year 3. The lender minimum is 1.30."),
+                ('$4.78m', "Value at a 5.5 percent cap rate, about $1.7 million over cost."),
+                ('3.3x', "Money back on equity over 10 years.")]) + '</div>'),
+           ("What moves it", "No single shock breaks it. All of them do.",
+            P("I ran each risk alone, then stacked them. Rent is the one that matters most. At 20 percent lower rent the return falls to 9.6 percent, just under our 10 percent hurdle. The bear case pays full ask, spends 2.6 times the site budget and signs weaker tenants, and equity loses about 40 cents on the dollar.") +
+            dfig([("ground_shocks.png", "Levered return under each change", "The base case in orange. Each grey bar changes one thing, apart from the last.", True)])),
+           ("What a lender would ask", "What if one tenant leaves?",
+            P("This is the weakest part of the deal. With both tenants paying, income covers the loan 1.81 times. If the coffee pad goes dark it is 0.91, and if the fast food pad goes dark it is 0.53. Neither lease carries the loan alone.",
+              "Year 2 is also tight at 1.27 times, under the 1.30 minimum, because full loan payments start before full rent does. I would ask the lender for interest only until both tenants are paying.")),
+           ("How it is built", "One set of inputs, every tab follows",
+            bul(["<b>One switch.</b> Bear, base and bull sit on the assumptions tab and every other tab follows it.",
+                 "<b>Checks.</b> The sale value, the loan balance and the scenario engine are each worked out twice and have to match.",
+                 "<b>Tables that rerun.</b> Each cell in the sensitivity tables runs the whole cash flow again.",
+                 "<b>Help.</b> I used Claude to help build the workbook."])),
+           ("What it does not show", "The limits",
+            bul(["<b>It is a class project.</b> Nobody bought anything and no tenant has signed.",
+                 "<b>Site work is an estimate.</b> No engineer has priced it, and it is the number most likely to be wrong.",
+                 "<b>Wetlands and title were open.</b> Both were conditions to close, not solved problems.",
+                 "<b>Cap rates are from other deals.</b> A small town site may trade wider than the comps."]))],
+          banner=("assets/banners/ground.jpg", "Left, the yearly return to equity in each case. Right, the yield on what it costs to build against the market cap rate for leases like these."))
+
 # ---------- credit toolkit ----------
 KIT = [("AT&T", "3.7x", "5.8x", "Re-underwrite", "Leverage over my 3.5x limit"),
        ("Carnival", "3.3x", "6.2x", "Intact", "Nothing new since the 8-K of November 4"),
@@ -1133,6 +1174,7 @@ case_page("education.html", "Education", "Business Administration at UMass Lowel
           "Education", "UMass Lowell", "Bachelor of Science in Business Administration. Expected May 2027.",
           "My concentrations are Finance and Marketing, with a minor in Quantitative Economics. My GPA is 3.6 out of 4.0.",
           [("Coursework", "Relevant classes", pills(["Financial Derivatives", "Financial Institutions and Markets", "Financial Statement Analysis"])),
+           ("Memberships", "Memberships", pills(["Boston Securities Traders Association"])),
            ("Certifications", "Credentials", pills(["Capital Markets and Securities Analyst, CMSA", "Bloomberg Finance Fundamentals", "Spreadsheet Analysis"]))], banner=("babylon-panel", "With Professor Ravi Jain and the Donahue Center team before From Gold to Tokens, September 21."))
 case_page("skills.html", "Skills", "Tools, models and data skills.",
           "Skills", "Tools and certifications", "Terminal, code, models and AI tools.",

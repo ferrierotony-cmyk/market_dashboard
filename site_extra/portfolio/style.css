@@ -688,6 +688,7 @@ html[data-motion="off"]::view-transition-group(*), html[data-motion="off"]::view
 .vt-dashboard { view-transition-name: fig-dashboard; view-transition-class: figure; }
 .vt-education { view-transition-name: fig-education; view-transition-class: figure; }
 .vt-finance-society { view-transition-name: fig-finance-society; view-transition-class: figure; }
+.vt-ground { view-transition-name: fig-ground; view-transition-class: figure; }
 .vt-lab { view-transition-name: fig-lab; view-transition-class: figure; }
 .vt-media { view-transition-name: fig-media; view-transition-class: figure; }
 .vt-primary { view-transition-name: fig-primary; view-transition-class: figure; }
