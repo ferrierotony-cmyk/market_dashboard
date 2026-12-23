@@ -865,7 +865,7 @@ case_page("primary.html", "Primary Market Monitor", "A daily log of new bond dea
                  "<b>What did not price.</b> Deals stuck at talk for more than a week get flagged, and I look up why."]) +
             P('At <a href="finsight.html">Finsight</a> I collected order books for a platform. This is my own log. It adds how the bonds traded afterwards and the deals that did not get done.')),
            ("How it is built", "A workbook, by hand",
-            P("An Excel workbook with one row a tranche. The school terminal does not allow exports, so I read the monitor each morning and the rows go in by hand. The stats, the front page and the charts are formulas off the log. Treasury yields, index spreads and the VIX come from FRED. Coupons and use of proceeds are checked against company releases and SEC filings where there is one. I used Claude to help build the workbook and I checked the numbers myself.")),
+            P("An Excel workbook with one row a tranche. The new issue monitor does not export, so I read it each morning and the rows go in by hand. Bond search fills in what I miss. The stats, the front page and the charts are formulas off the log. Treasury yields, index spreads and the VIX come from FRED. Coupons and use of proceeds are checked against company releases and SEC filings where there is one. I used Claude to help build the workbook and I checked the numbers myself.")),
            ("What it does not show", "The limits",
             bul(["<b>Order books.</b> Book size and new issue concession are not on the monitor, so cover is blank. That is the next thing to add.",
                  "<b>Every deal.</b> I skip taps and anything under about $50 million. The Asian and euro rows are only as complete as the screen I saw that morning.",
@@ -879,7 +879,7 @@ case_page("primary.html", "Primary Market Monitor", "A daily log of new bond dea
 # Numbers from the underwriting model, base case. mk_ground_banner.py redraws the pictures. No seller, teammate or tenant names and no file on this page.
 case_page("ground.html", "Ground Lease Underwriting", "An underwriting model for two drive-thru ground leases on a vacant commercial lot, with debt, returns, scenarios and a single tenant stress test.",
           "Project", "Ground Lease Underwriting", "Team project for my real estate finance class. November to December 2026. Excel.",
-          "Six of us pitched a real vacant lot north of Lowell to a panel. I owned the financial model.",
+          "Six of us pitched a real vacant lot north of Lowell to a panel and came in first. I owned the financial model.",
           [("In short", "In short",
             story("Does it pay to buy a vacant commercial lot, prepare two pads and lease the ground to drive-thru tenants?",
                   "A 17 tab Excel model with a budget, two leases, a loan, a 10 year hold and three scenarios. Rents and cap rates come from comps.",
@@ -978,18 +978,21 @@ case_page("banks.html", "Regional Bank Credit Monitor", "Five super-regional ban
            ("The scorecard", "Third quarter 2026", bk_table +
             '<p class="note">Ratios as each bank reported them for the quarter ended September 30, 2026. Ranks are equal weighted across six measures.</p>'),
            ("What I found", "Three things the five banks share",
-            bul(["<b>Tangible equity fell at all five in the third quarter</b> while regulatory capital held. The 10-Qs confirm why. Accumulated other comprehensive income fell between $1.5 billion and $2.4 billion at each bank, because bond portfolios lost value as the 10 year went from 4.44 percent at the end of June to 5.29 percent at the end of September. Those losses hit tangible equity but not CET1 for banks this size.",
+            bul(["<b>Tangible equity fell at all five in the third quarter</b> while regulatory capital held. The 10-Qs confirm why. Accumulated other comprehensive income fell between $1.5 billion and $2.4 billion at each bank, because bond portfolios lost value as the 10 year went from 4.44 percent at the end of June to 5.29 percent at the end of September. Those losses hit tangible equity but not CET1 for banks this size today. The capital rule finalized on December 10 starts to change that on January 1, 2028, and lets banks phase it in through 2033.",
                  "<b>Reserves are thinning.</b> Four of the five wrote off more than they set aside, or released reserves. Only U.S. Bancorp is still building, and the same pattern shows up across large banks.",
                  "<b>Loans are growing faster than deposits</b> almost everywhere."]) +
             P("Each bank also has its own story. PNC grew risk weighted assets 15 percent, partly from buying FirstBank in January, and CET1 fell four quarters in a row. Truist released reserves under a new CEO and moved loan risk to investors through its first credit linked note. Fifth Third closed Comerica and is the only bank in the group with problem loans rising.")),
            ("The relative value call", "Where I disagree with the spreads",
             P("I ranked each bank on the numbers and compared that rank with its spread rank. KeyCorp is second on fundamentals and widest in the market, with the best capital and funding in the group. PNC is fourth on fundamentals and second tightest. The market is paying for PNC's size and franchise, which my scorecard does not score.",
               "Fifth Third looks slightly rich. It is last on the numbers and still trades inside KeyCorp. It also had the only negative outlook in the group until December 17, when Moody's moved it to stable.")),
-           ("Since the scorecard", "What the agencies have done in December",
+           ("Since the scorecard", "What December did to the calls",
             bul(["<b>Fifth Third.</b> Moody's affirmed Baa1 on December 17 and moved the outlook to stable from negative. That takes away one of my reasons for calling it rich. The numbers still rank it last.",
                  "<b>KeyCorp.</b> S&amp;P affirmed BBB on December 11 and kept the outlook positive. The upgrade I named as the trigger has not happened yet.",
+                 "<b>The spreads.</b> I marked one bond from each bank again on December 23. All five were wider than on November 30, by about 13 basis points on average, and the order did not change. Fifth Third moved the most and PNC and U.S. Bancorp moved the least.",
+                 "<b>How the calls are doing.</b> Fifth Third looking rich was right so far. KeyCorp looking cheap has not paid off, since it widened with the group. PNC looking rich was wrong so far. One month is not a track record.",
+                 "<b>What I can't explain yet.</b> The Fed estimates the new rule lowers required CET1 for this group by about 3.5 percent, even after counting bond losses. Easier rules and wider spreads do not line up, so I am still looking for the reason.",
                  "<b>What has not changed.</b> The ranks are on third quarter numbers. Fourth quarter results in January are the next real update."]) +
-            '<p class="note">Rating actions as reported by Cbonds, checked December 22, 2026.</p>'),
+            '<p class="note">Rating actions as reported by Cbonds, checked December 22, 2026. Capital rule from the final rule published by the Federal Reserve on December 10, 2026. Bond marks are my own from December 23.</p>'),
            ("Commercial real estate", "The gap I said I would fill", cre_table +
             '<p class="note">CRE is construction, multifamily and non-owner-occupied commercial property loans, over Tier 1 capital plus loan loss reserves. Problem CRE is noncurrent CRE loans over all CRE loans. Tangible equity is total equity less intangibles. Bank level call report figures, quarter ended September 30, 2026. AOCI change is from each holding company&#39;s 10-Q.</p>' +
             P("Regulators look harder at a bank once CRE passes 300 percent of capital. None of the five is close. KeyCorp is the highest at 71 percent, and it also lost the most tangible equity in the quarter, 9.4 percent. That is a fair reason for the market to want more spread on KeyCorp, and it makes my cheap call weaker than the scorecard alone says.",
