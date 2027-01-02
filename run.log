@@ -1,0 +1,46 @@
+[2027-01-02 08:47:56] ==== dashboard build (morning) started in /home/runner/work/market_dashboard/market_dashboard ==== 
+[2027-01-02 08:47:56] FRED: 49 series 
+[2027-01-02 08:48:15]   FRED MORTGAGE30US: failed 
+[2027-01-02 08:48:38]   FRED UNRATE: failed 
+[2027-01-02 08:48:54] Treasury.gov: fetched, curve through 2026-12-31 
+[2027-01-02 08:48:54] Yahoo daily: 527 symbols (parallel) 
+[2027-01-02 08:48:58] Yahoo daily: 527 fetched, 0 from cache, 0 failed 
+[2027-01-02 08:48:58] Yahoo candles: 24 detail symbols (intraday + weekly bars) 
+[2027-01-02 08:49:27]   Cboe TLT: failed 
+[2027-01-02 08:49:33]   Cboe LQD: failed 
+[2027-01-02 08:49:40]   Cboe HYG: failed 
+[2027-01-02 08:49:46]   Cboe T: failed 
+[2027-01-02 08:49:52]   Cboe VZ: failed 
+[2027-01-02 08:49:58]   Cboe DIS: failed 
+[2027-01-02 08:50:05]   Cboe AMZN: failed 
+[2027-01-02 08:50:11]   Cboe CCL: failed 
+[2027-01-02 08:50:17]   Cboe F: failed 
+[2027-01-02 08:50:23]   Cboe XOM: failed 
+[2027-01-02 08:50:30]   Cboe BAC: failed 
+[2027-01-02 08:50:36]   Cboe JPM: failed 
+[2027-01-02 08:50:42]   Cboe JNJ: failed 
+[2027-01-02 08:50:48]   Cboe PFE: failed 
+[2027-01-02 08:50:55]   Cboe BA: failed 
+[2027-01-02 08:51:01]   Cboe AAPL: failed 
+[2027-01-02 08:51:07]   Cboe MSFT: failed 
+[2027-01-02 08:51:13]   Cboe NVDA: failed 
+[2027-01-02 08:51:13] Market universe: Nasdaq screener 
+[2027-01-02 08:51:14]   Stream error in the HTTP/2 framing layer [api.nasdaq.com]:
+HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2) for https://api.nasdaq.com/api/screener/stocks 
+[2027-01-02 08:51:16]   Stream error in the HTTP/2 framing layer [api.nasdaq.com]:
+HTTP/2 stream 3 was not closed cleanly: INTERNAL_ERROR (err 2) for https://api.nasdaq.com/api/screener/stocks 
+[2027-01-02 08:51:20]   screener unavailable, trying the symbol directory 
+[2027-01-02 08:51:21]   5588 common stocks from Nasdaq symbol directory 
+[2027-01-02 08:51:21] Market universe: Yahoo quotes for 5588 symbols in batches of 200 
+[2027-01-02 08:51:37]   5578 of 5588 quoted 
+[2027-01-02 08:51:41] FRED calendar: 1224 release dates 
+[2027-01-02 08:51:41] FRED calendar: no release named 'Consumer Price Index' in the next 45 days. Closest FRED names: G.19 Consumer Credit | Harmonized Indices of Consumer Prices (HICP) | Surveys of Consumers 
+[2027-01-02 08:51:41] FRED calendar: no release named 'Employment Situation' in the next 45 days. Closest FRED names: ADP National Employment Report | Kansas City Fed Model-based Natural Unemployment Rate | Unemployment Insurance Weekly Claims Report | State Unemployment Insurance Weekly Claims Report | Texas Employment Data 
+[2027-01-02 08:51:41] FRED calendar: no release named 'Personal Income and Outlays' in the next 45 days. No similar name found. 
+[2027-01-02 08:51:41] FRED calendar: no release named 'Gross Domestic Product' in the next 45 days. No similar name found. 
+[2027-01-02 08:51:41] FRED calendar: no release named 'Advance Monthly Sales for Retail and Food Services' in the next 45 days. Closest FRED names: Chicago Fed Advance Retail Trade Summary 
+[2027-01-02 08:51:41] FRED calendar: no release named 'Producer Price Index' in the next 45 days. No similar name found. 
+[2027-01-02 08:51:41] FRED calendar: no release named 'Employment Cost Index' in the next 45 days. Closest FRED names: ADP National Employment Report | Kansas City Fed Model-based Natural Unemployment Rate | Unemployment Insurance Weekly Claims Report | State Unemployment Insurance Weekly Claims Report | Texas Employment Data 
+[2027-01-02 08:51:43] Alert rules: 21 enabled, 24 fired 
+[2027-01-02 08:51:46] Built /home/runner/work/market_dashboard/market_dashboard/output/market_dashboard.html  (window: SELECTIVE, health: 77 STABLE, alerts: 34) 
+[2027-01-02 08:51:46] ==== finished OK ==== 
