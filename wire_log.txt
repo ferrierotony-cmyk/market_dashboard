@@ -1,0 +1,79 @@
+bing release links 88
+globenewswire_rss release links 0
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=tender%20offer%20notes&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=tender%20offer%20notes&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=tender%20offers%20senior%20notes&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=tender%20offers%20senior%20notes&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=exchange%20offer%20notes&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=exchange%20offer%20notes&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=any%20and%20all%20notes&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=any%20and%20all%20notes&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=consent%20solicitation%20notes&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=consent%20solicitation%20notes&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=early%20tender%20results&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=early%20tender%20results&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=offer%20to%20purchase%20notes&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=offer%20to%20purchase%20notes&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=cash%20tender%20offer&page=1&pagesize=100
+HTTP 403 https://www.prnewswire.com/search/news/?keyword=cash%20tender%20offer&page=1&pagesize=100
+prnewswire release links 0
+globenewswire release links 797
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=tender%20offer%20notes&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=tender%20offer%20notes&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=tender%20offers%20senior%20notes&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=tender%20offers%20senior%20notes&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=exchange%20offer%20notes&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=exchange%20offer%20notes&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=any%20and%20all%20notes&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=any%20and%20all%20notes&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=consent%20solicitation%20notes&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=consent%20solicitation%20notes&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=early%20tender%20results&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=early%20tender%20results&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=offer%20to%20purchase%20notes&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=offer%20to%20purchase%20notes&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=cash%20tender%20offer&page=1
+HTTP 403 https://www.businesswire.com/newsroom?searchTerm=cash%20tender%20offer&page=1
+businesswire release links 0
+newswire links total 885
+HTTP 403 https://www.businesswire.com/news/home/20260218032317/en/Genesis-Energy-L.P.-Announces-Increase-to-Previously-Announced-
+HTTP 403 https://www.businesswire.com/news/home/20260218551469/en/Genesis-Energy-L.P.-Announces-Tender-Offer-for-Up-to-%24490-mil
+HTTP 403 https://www.streetinsider.com/PRNewswire/ALLEGIANT+TRAVEL+COMPANY+ANNOUNCES+LAUNCH+OF+TENDER+OFFER+AND+CONSENT+SOLICITAT
+HTTP 403 https://www.streetinsider.com/Globe+Newswire/SCOR%3A+Results+of+the+cash+tender+offer+on+subordinated+notes/26604263.htm
+HTTP 403 https://www.marketscreener.com/news/cms-energy-corporation-announces-pricing-expiration-and-results-of-tender-offer-for-
+HTTP 403 https://www.marketscreener.com/news/the-j-m-smucker-company-announces-cash-tender-offers-for-its-senior-notes-ce7851dddd
+HTTP 403 https://www.streetinsider.com/Business+Wire/General+Mills+Announces+Cash+Tender+Offers+for+its+Senior+Notes/27146147.htm
+HTTP 403 https://www.marketscreener.com/news/the-j-m-smucker-company-announces-expiration-and-results-of-cash-tender-offers-for-i
+HTTP 403 https://www.businesswire.com/news/home/20260310773357/en/Greenidge-Generation-Announces-Commencement-of-Exchange-Offer-f
+HTTP 403 https://www.streetinsider.com/PRNewswire/Grubhub+Announces+Exchange+Offer+and+Consent+Solicitation+for+5.500%25+Senior+N
+HTTP 403 https://www.businesswire.com/news/home/20260322634073/en/Coeur-Mining-Inc.-Announces-Commencement-of-Exchange-Offer-and-
+HTTP 403 https://www.streetinsider.com/Corporate+News/Alibaba+completes+exchange+offer+for+%242.6+billion+in+senior+notes/2543546
+HTTP 404 https://www.morningstar.com/news/pr-newswire/20260526hs68000/borr-drilling-limited-announces-any-and-all-cash-tender-off
+HTTP 403 https://www.marketwatch.com/press-release/banco-macro-s-a-announces-cash-tender-offer-for-any-and-all-of-its-outstanding
+HTTP 403 https://www.businesswire.com/news/home/20240916243296/en/Finance-of-America-Announces-Exchange-Offer-and-Consent-Solicit
+HTTP 403 https://www.streetinsider.com/Business+Wire/Radiology+Partners+Announces+Commencement+of+Consent+Solicitation+for+its+Se
+HTTP 403 https://www.marketscreener.com/news/tullow-holdco-2-limited-launches-consent-solicitation-to-extend-launch-milestone-dat
+HTTP 403 https://www.marketscreener.com/news/golden-energy-and-resources-pte-ltd-announces-results-of-exchange-offer-and-consent-
+HTTP 404 https://www.morningstar.com/news/pr-newswire/20260820cl30206/corteva-announces-early-tender-results-and-extension-of-exp
+HTTP 403 https://www.streetinsider.com/Globe+Newswire/MC+Brazil+Downstream+Trading+S.%C3%A0+r.l.+Announces+Early+Tender+Results+a
+wire releases kept 25
+HTTP 429 https://www.enidnews.com/region/occidental-announces-early-tender-results-and-upsize-in-cash-tender-offers-and-consent/a
+HTTP 403 https://www.streetinsider.com/Globe+Newswire/Occidental+Announces+Early+Tender+Results+and+Upsize+in+Cash+Tender+Offers+
+HTTP 404 https://finance.yahoo.com/markets/stocks/articles/clarivate-commences-offer-purchase-cash-121500631.html
+HTTP 202 https://www.morningstar.com/news/pr-newswire/20261102ny86403/cloud-software-group-commences-offer-to-purchase-for-cash-u
+HTTP 202 https://www.morningstar.com/news/business-wire/20261116299356/santander-holdings-usa-inc-commences-offer-to-purchase-for
+HTTP 403 https://www.streetinsider.com/PRNewswire/The+Commonwealth+of+The+Bahamas+Announces+an+Offer+to+Purchase+for+Cash+Five+Se
+HTTP 202 https://www.morningstar.com/news/pr-newswire/20260923la54641/opentext-announces-cash-tender-offer-for-a-portion-of-its-o
+HTTP 403 https://www.marketscreener.com/news/icahn-enterprises-l-p-announces-cash-tender-offer-for-up-to-usd-300-million-in-maxim
+HTTP 403 https://www.streetinsider.com/PRNewswire/Novolex+Announces+Cash+Tender+Offer+for+7.950%25+Debentures+due+2025+of+Pactiv+
+HTTP 403 https://www.businesswire.com/news/home/20251114500890/en/Global-Atlantic-Fin-Company-Announces-Any-And-All-Cash-Tender-O
+HTTP 403 https://www.streetinsider.com/Globe+Newswire/TRC+Capital+Investment+Corporation+Announces+Cash+Tender+Offer+for+4.350%25
+HTTP 403 https://www.businesswire.com/news/home/20251121543741/en/Global-Atlantic-Fin-Company-Announces-Expiration-and-Results-of
+HTTP 403 https://www.businesswire.com/news/home/20240926382670/en/Aethon-United-Announces-Final-Results-and-Expiration-of-Tender-
+HTTP 403 https://www.streetinsider.com/Business+Wire/Sallie+Mae+Announces+Final+Results+and+Expiration+of+Tender+Offer+for+Its+3.
+HTTP 403 https://www.businesswire.com/news/home/20260305084912/en/Matador-Resources-Company-Announces-Expiration-and-Results-of-C
+HTTP 403 https://www.streetinsider.com/PRNewswire/CNX+Resources+Corporation+Announces+Final+Results+and+Expiration+of+Tender+Offe
+HTTP 403 https://fox40.com/business/press-releases/cision/20250501NY78579/corporacion-financiera-de-desarrollo-s-a-cofide-announc
+HTTP 429 https://www.wboc.com/online_features/press_releases/oceanica-lux-announces-successful-pricing-of-u-s-625-000-000-11-250-
+HTTP 403 https://www.keloland.com/business/press-releases/cision/20250318PH42441/aes-announces-the-expiration-and-results-of-cash
+wire releases added 45 meta rows now 605
